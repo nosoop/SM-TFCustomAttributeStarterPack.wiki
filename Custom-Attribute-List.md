@@ -1,0 +1,174 @@
+Here are a list of weapon attributes in this collection.
+
+`alt fire throws cleaver`
+- Throws a Flying Guillotine on alt-fire, disabling the weapon for a period of time.
+- Provided by `alt_fire_throws_cleaver.smx`
+- Attribute value is a varstring with the following options:
+  - `velocity` sets the speed of the cleaver.  Default is 3000 HU.
+  - `regen` is the amount of time the weapon is unusable in seconds.  Default is 10s.
+- Requested by Karma Charger and used in his [Magnum Opus][] video.
+- Can be applied to any primary / secondary / melee weapon.
+
+`custom buff type`
+- Shared plugin that allows plugins to implement their own custom buff type.  See the custom buffs section for more information.
+- Provided by `attr_buff_override.smx`
+- Attribute value is a string specifying the buff type that is applied.
+- Requested by Karma Charger and used in his Merasmus' Private Stash 2.0 Workshop item demonstration video.  Originally only implemented one buff type, which has been refactored into a buff handler.
+- Applied to the Soldier's buff items and Sniper's Hitman's Heatmaker.  Other rage-using items may work.  `custom soldier buff type` is a name kept for backwards compatibility.
+
+`medigun charge is group overheal`
+- Ubercharge heals all players within a given radius.
+- Provided by `attr_group_overheal_uber.smx`
+- Attribute value is a varstring with the following options (values for ubercharge healing only):
+  - `range` sets the range of the radius healing.  Default is 5x dispenser range (320 HU).
+  - `heal_rate` is the amount players are healed per second.  Default is 30 HP/s.
+  - `overheal_ratio` is the multiplier of the heal recipient's max health that overheal is set to.  Defaults to 1.5, or 150%.
+  - `overheal_duration_mult` is the decay rate of the overheal.  Larger numbers correspond to slower decay.  Defaults to 2.0.
+  - `fixed_heal_rate` determines if players are healed at a faster rate when they are out of combat.  Defaults to 1 (enabled).
+- Requested by Karma Charger and is used in his [Der Schmerzschild][] video.
+- Applied to Mediguns.
+
+`disable medic regen while active`
+- Disables Medic's natural healing regen while the weapon with this attribute is active.
+- Provided by `attr_medic_disable_active_regen.smx`
+- Attribute value is any non-zero number to enable.
+- Requested by Crafting.
+- Can be applied to any weapon, though it only does anything when the weapon is equipped by a Medic.
+
+`nailgun custom slow`
+- Adds a slowdown with a duration that is stacked on hit.
+- Provided by `attr_nailgun_slow.smx`
+- Attribute value is a varstring with the following options:
+  - `move_ratio` sets the max speed multiplier on the target player.  Default is 0.5, or half speed.
+  - `slow_add_time` is the amount of slow time added per hit.  Defaults to 1 second.
+  - `slow_max_time` is the maximum amount of slow time applied to a player.  Defaults to 5 seconds.
+- Requested by Karma Charger and used in his Nailgun video.
+- Can be applied to any damage-dealing weapon.
+
+`banner rage fill multiplier`
+- Multiplies the amount of rage attacks contribute to the given banner.
+- Provided by `attr_rage_meter_mult.smx`
+- Attribute value is a multiplier on rage.  Divide the banner's required fill amount to get your damage requirement.
+- Requested by Karma Charger and used in his Merasmus' Private Stash 2.0 video.
+- Only applicable to banners.  A more generalized one for any rage type would be nice.
+
+`rage on headshot`
+- Adds to the rage meter on headshots.
+- Provided by `attr_rage_on_headshot.smx`
+- Attribute value is a varstring with the following options:
+  - `add_while_draining` determines if rage can be added to a currently active meter.  Defaults to 0 (false).
+  - `amount` is the amount of rage to add to the meter.  Maximum rage is 100.0.
+- Requested by Karma Charger and used in his Essendon Eliminator video.
+- Only applicable to Sniper Rifles, and I *think* they need to support rage.
+
+`sapper recharge time`
+- Disables the Spy's Sapper for a period of time after it's been placed on a building.
+- Provided by `attr_sapper_recharge_time.smx`
+- Attribute value is a floating-point number specifying the amount of time the sapper is disabled for.
+- Requested by Karma Charger and used in his Subjugated Saboteur video.
+- Only applicable to Sappers.
+
+`sapper reprograms buildings`
+- Converts sapped buildings to the Spy's team after a period of time.  Buildings are destroyed later.  Engineer still has ownership to the building.  Unfit for production use.
+- Provided by `attr_sapper_reprograms_buildings.smx`
+- Attribute value is a varstring with the following options:
+  - `sap_time` is the grace period after a building is sapped before the Spy has ownership.  Defaults to 5 seconds.
+  - `self_destruct_time` is the grace period before the building is destroyed.  Must be larger than 0.  Defaults to 15.0.  Should probably be moved into a separate attribute.
+- Requested by Karma Charger and used in his Subjugated Saboteur video.
+- Only applicable to sappers.
+
+`weapon always gibs on kill`
+- Weapon always gibs players.
+- Provided by `attr_weapon_always_gibs_on_kill.smx`
+- Attribute value is any non-zero number to enable.
+- Requested by Karma Charger.
+- Applicable to any weapon.
+
+`cloak debuff time scale`
+- Overrides the game's hardcoded debuff condition reduction amount (e.g., Jarate, bleed, afterburn) while a player is cloaked.
+- Provided by `cloak_debuff_time_scale.smx`
+- Attribute value is a multiplier.  0.5 makes status effects last half as long, 2.0 makes them last twice as long, etc.
+- Requested by Crafting.
+- Applicable to Spy's invis watches.
+
+`condition stack on hit`
+- Applies an arbitrary condition for a stackable duration.
+- Provided by `condition_stack_on_hit.smx`
+- Attribute value is a varstring with the following options:
+  - `condition` is the condition's integer value to be applied.  Not all conditions are guaranteed to work.
+  - `falloff_range_min` / `falloff_range_max` is the range at which the condition duration drops off.  Minimum range is 32.0 (which is about as close as another player can be).
+  - `duration_at_min` / `duration_at_max` is the range of durations that can be set with the condition.
+  - `max_duration` is the maximum duration that can be applied.
+  - `additive` determines if the computed duration is added to an existing timer if present.
+- Requested by Karma Charger and used in his [Plastic Pisstol][] and [Golden Showers][] videos.
+- Applicable to any weapon, though particular options indicate intent for ranged weapons.
+
+`damage increase mult on hit`
+- Each hit adds to a weapon's damage multiplier.
+- Provided by `damage_increase_on_hit.smx`
+- Attribute value is a varstring with the following options:
+  - `amount` is the additive amount applied to the damage multiplier.
+  - `max` is the maximum multiplier amount (e.g., 0.5 means the damage caps out at 150%).
+  - `decay_start` determines when the multiplier begins to decay after no hits.
+  - `decay_per_second` is the rate that the multiplier decreases.
+  - `reset_on_kill` determines if kills reset the additive multiplier to 0.
+- Requested by Crafting.
+- Applicable to any damage-dealing weapon.
+
+`oil replaces airblast`
+- Flamethrower alt-fire creates an "oil" projectile that can be ignited by fire damage-dealing weapons or burning players.  A reimplementation of the Firkin' Flamer from AW2 with a much more efficient oil system.
+- Provided by `flamethrower_alt_fire_oil.smx`
+- Attribute value is a non-zero number to enable.
+- Requested by Crafting.
+- Applicable to flamethrowers.
+
+`full clip refill after time`
+- Automatically refills the entire clip of a weapon after a set time since the first shot.  Does not affect stored ammo.
+- Provided by `full_clip_refill_after_time.smx`
+- Attribute value is a number indicating the amount of time before the clip is refilled.
+- Requested by Karma Charger and used in his [Plastic Pisstol][] video.
+- Applicable to any weapon with a clip.  Untested on weapons that use the ammo counter as their clip (such as flamethrowers and miniguns).
+
+`keep disguise on attack`
+- Prevents a Spy from losing their disguise when they attack.  Wrapper for an unusable official attribute.
+- Provided by `keep_disguise_on_attack.smx`
+- Attribute value is non-zero to enable.
+- Requested by Crafting.
+- Applicable to any weapon that can attack, though obviously only works if the player is disguised.
+
+`lunchbox override pickup type`
+- Directly patches the Heavy's lunch item throw behavior to allow specifying various pickups.  Models remain unchanged.
+- Provided by `lunchbox_override_pickup_type.smx`
+- Attribute value is a string specifying an entity class (hardcoded restrictions to `item_healthammokit`, `item_ammopack_*`, and `item_healthkit_*` &mdash; other entity classes may or may not work, remove the checks at your peril).
+- Requested by Crafting.
+- Applicable to Heavy's secondary items.
+
+`mod crit type on hitgroup`
+- Applies a crit modifier when hitting a specific hitgroup.  Like critting on headshots, but for any weapon.
+- Provided by `mod_crit_type_on_hitgroup.smx`
+- Attribute value is a varstring with the following options:
+  - `hitgroup` is the hit group that must be hit to apply the modifier.  See `HITGROUP_*` definitions in [`shareddefs.h`](https://github.com/ValveSoftware/source-sdk-2013/blob/master/mp/src/game/shared/shareddefs.h) from the SDK.
+  - `crit_type` is the critical hit type to set.  `1` for mini-crits, `2` for full crits.
+- Requested by Karma Charger and used in his [Magnum Opus][] video.
+- Applicable mainly to hitscan weapons.
+
+`mod building health`
+- Sets building maximum health to an arbitrary value.  Probably doesn't work well with buildings past level 1.
+- Provided by `override_building_health.smx`
+- Attribute value is a varstring with the following options:
+  - `sentry` to set sentry health.
+  - `dispenser` to set dispenser health.
+  - `teleporter_entrance` and `teleporter_exit` to specify teleporter entrance and exit health; both can also be specified with `teleporter`.
+- Requested by Crafting.
+- Applicable to the Engineer's melee weapon.
+
+`mod syringes heal teammates`
+- Syringes heal a fixed amount when hitting teammates.
+- Provided by `projectile_heal_on_teammate_contact.smx`
+- Attribute value is an amount to heal.
+- Should work on projectile weapons, but mostly tested with Syringes.
+
+[Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
+[Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
+[Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
+[Golden Showers]: https://youtu.be/9uKh6NjHprg

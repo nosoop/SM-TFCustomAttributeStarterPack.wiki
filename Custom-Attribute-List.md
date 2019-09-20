@@ -1,4 +1,4 @@
-Here are a list of weapon attributes in this collection.
+Here are a list of weapon attributes in this pack.
 
 `alt fire throws cleaver`
 - Throws a Flying Guillotine on alt-fire, disabling the weapon for a period of time.
@@ -10,9 +10,9 @@ Here are a list of weapon attributes in this collection.
 - Can be applied to any primary / secondary / melee weapon.
 
 `custom buff type`
-- Shared plugin that allows plugins to implement their own custom buff type.  See the custom buffs section for more information.
+- Shared plugin that allows plugins to implement their own custom buff type.  This hooks directly into the system, preventing side effects from attempting to work around the game's buffs (flickering buffs, HUD elements, etc.)
 - Provided by `attr_buff_override.smx`
-- Attribute value is a string specifying the buff type that is applied.
+- Attribute value is a string specifying the buff type that is applied.  See the [custom buffs section](Custom-Buffs) for buff implementations.
 - Requested by Karma Charger and used in his Merasmus' Private Stash 2.0 Workshop item demonstration video.  Originally only implemented one buff type, which has been refactored into a buff handler.
 - Applied to the Soldier's buff items and Sniper's Hitman's Heatmaker.  Other rage-using items may work.  `custom soldier buff type` is a name kept for backwards compatibility.
 

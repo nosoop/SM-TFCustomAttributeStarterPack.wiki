@@ -167,7 +167,22 @@ Here are a list of weapon attributes in this pack.
 - Attribute value is an amount to heal.
 - Should work on projectile weapons, but mostly tested with Syringes.
 
+### `medigun drains health`
+- Medigun can latch onto enemies and healing any target drains their health.  Note that damaging teammates requires setting `mp_friendlyfire` to "1".  Gain 10% Ubercharge for every player killed.
+- Provided by `joke_medigun_mod_drain_health.smx`
+- Attribute value is the amount of damage to deal per second.
+- Requested by Karma Charger and is used in his [Medick-Gun][] video.
+- Only works on Medi-Guns.
+
+### `ubercharge nukes everything in radius`
+- Ubercharge triggers a massive explosion and screenshake, dealing 69420 damage to all buildings / players within the radius.
+- Provided by `joke_medigun_mod_drain_health.smx`
+- Attribute value defines the radius of the explosion.
+- Requested by Karma Charger and is used in his [Medick-Gun][] video.
+- Only works on Medi-Guns.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
 [Golden Showers]: https://youtu.be/9uKh6NjHprg
+[Medick-Gun]: https://youtu.be/9dMGcuvi5Xc

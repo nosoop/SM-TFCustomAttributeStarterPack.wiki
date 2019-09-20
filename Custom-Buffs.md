@@ -2,18 +2,18 @@ These are the custom buff types available in this pack.
 
 The names are used for the `custom buff type` attribute specified in the [Custom Attribute List](Custom-Attribute-List).
 
-`crit-banner`
+### `crit-banner`
 - Gives owner and surrounding players the crit boosted and marked for death conditions.
 - Provided by `buff_crit_and_mark_for_death.smx`
 - Requested by Karma Charger and used in his Merasmus' Private Stash 2.0 video.
 
-`rocket-aiming-control`
+### `rocket-aiming-control`
 - Gives owner the ability to control rockets they own.
 - Provided by `buff_control_rockets.smx`
 - Has an attribute `rocket control buff turn rate`, which determines the percentage to turn towards the target per tick.  1.0 instantly snaps the rocket towards the target point.  Recommended value is `0.05` or similar.
 - Requested by Karma Charger and used in his [Call To Arms][] video.
 
-`spy smokeout`
+### `spy smokeout`
 - Gives owner the ability to see a smoke effect on disguised Spies.
 - Provided by `sniper_rage_smokeout_spies.smx`
 - Requested by Karma Charger and used in his Essendon Eliminator video.

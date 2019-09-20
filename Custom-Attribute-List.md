@@ -1,6 +1,6 @@
 Here are a list of weapon attributes in this pack.
 
-`alt fire throws cleaver`
+### `alt fire throws cleaver`
 - Throws a Flying Guillotine on alt-fire, disabling the weapon for a period of time.
 - Provided by `alt_fire_throws_cleaver.smx`
 - Attribute value is a varstring with the following options:
@@ -9,14 +9,13 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Magnum Opus][] video.
 - Can be applied to any primary / secondary / melee weapon.
 
-`custom buff type`
+### `custom buff type`
 - Shared plugin that allows plugins to implement their own custom buff type.  This hooks directly into the system, preventing side effects from attempting to work around the game's buffs (flickering buffs, HUD elements, etc.)
 - Provided by `attr_buff_override.smx`
 - Attribute value is a string specifying the buff type that is applied.  See the [custom buffs section](Custom-Buffs) for buff implementations.
-- Requested by Karma Charger and used in his Merasmus' Private Stash 2.0 Workshop item demonstration video.  Originally only implemented one buff type, which has been refactored into a buff handler.
 - Applied to the Soldier's buff items and Sniper's Hitman's Heatmaker.  Other rage-using items may work.  `custom soldier buff type` is a name kept for backwards compatibility.
 
-`medigun charge is group overheal`
+### `medigun charge is group overheal`
 - Ubercharge heals all players within a given radius.
 - Provided by `attr_group_overheal_uber.smx`
 - Attribute value is a varstring with the following options (values for ubercharge healing only):
@@ -28,14 +27,14 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and is used in his [Der Schmerzschild][] video.
 - Applied to Mediguns.
 
-`disable medic regen while active`
+### `disable medic regen while active`
 - Disables Medic's natural healing regen while the weapon with this attribute is active.
 - Provided by `attr_medic_disable_active_regen.smx`
 - Attribute value is any non-zero number to enable.
 - Requested by Crafting.
 - Can be applied to any weapon, though it only does anything when the weapon is equipped by a Medic.
 
-`nailgun custom slow`
+### `nailgun custom slow`
 - Adds a slowdown with a duration that is stacked on hit.
 - Provided by `attr_nailgun_slow.smx`
 - Attribute value is a varstring with the following options:
@@ -45,14 +44,14 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his Nailgun video.
 - Can be applied to any damage-dealing weapon.
 
-`banner rage fill multiplier`
+### `banner rage fill multiplier`
 - Multiplies the amount of rage attacks contribute to the given banner.
 - Provided by `attr_rage_meter_mult.smx`
 - Attribute value is a multiplier on rage.  Divide the banner's required fill amount to get your damage requirement.
 - Requested by Karma Charger and used in his Merasmus' Private Stash 2.0 video.
 - Only applicable to banners.  A more generalized one for any rage type would be nice.
 
-`rage on headshot`
+### `rage on headshot`
 - Adds to the rage meter on headshots.
 - Provided by `attr_rage_on_headshot.smx`
 - Attribute value is a varstring with the following options:
@@ -61,14 +60,14 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his Essendon Eliminator video.
 - Only applicable to Sniper Rifles, and I *think* they need to support rage.
 
-`sapper recharge time`
+### `sapper recharge time`
 - Disables the Spy's Sapper for a period of time after it's been placed on a building.
 - Provided by `attr_sapper_recharge_time.smx`
 - Attribute value is a floating-point number specifying the amount of time the sapper is disabled for.
 - Requested by Karma Charger and used in his Subjugated Saboteur video.
 - Only applicable to Sappers.
 
-`sapper reprograms buildings`
+### `sapper reprograms buildings`
 - Converts sapped buildings to the Spy's team after a period of time.  Buildings are destroyed later.  Engineer still has ownership to the building.  Unfit for production use.
 - Provided by `attr_sapper_reprograms_buildings.smx`
 - Attribute value is a varstring with the following options:
@@ -77,21 +76,21 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his Subjugated Saboteur video.
 - Only applicable to sappers.
 
-`weapon always gibs on kill`
+### `weapon always gibs on kill`
 - Weapon always gibs players.
 - Provided by `attr_weapon_always_gibs_on_kill.smx`
 - Attribute value is any non-zero number to enable.
 - Requested by Karma Charger.
 - Applicable to any weapon.
 
-`cloak debuff time scale`
+### `cloak debuff time scale`
 - Overrides the game's hardcoded debuff condition reduction amount (e.g., Jarate, bleed, afterburn) while a player is cloaked.
 - Provided by `cloak_debuff_time_scale.smx`
 - Attribute value is a multiplier.  0.5 makes status effects last half as long, 2.0 makes them last twice as long, etc.
 - Requested by Crafting.
 - Applicable to Spy's invis watches.
 
-`condition stack on hit`
+### `condition stack on hit`
 - Applies an arbitrary condition for a stackable duration.
 - Provided by `condition_stack_on_hit.smx`
 - Attribute value is a varstring with the following options:
@@ -103,7 +102,7 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Plastic Pisstol][] and [Golden Showers][] videos.
 - Applicable to any weapon, though particular options indicate intent for ranged weapons.
 
-`damage increase mult on hit`
+### `damage increase mult on hit`
 - Each hit adds to a weapon's damage multiplier.
 - Provided by `damage_increase_on_hit.smx`
 - Attribute value is a varstring with the following options:
@@ -115,35 +114,35 @@ Here are a list of weapon attributes in this pack.
 - Requested by Crafting.
 - Applicable to any damage-dealing weapon.
 
-`oil replaces airblast`
+### `oil replaces airblast`
 - Flamethrower alt-fire creates an "oil" projectile that can be ignited by fire damage-dealing weapons or burning players.  A reimplementation of the Firkin' Flamer from AW2 with a much more efficient oil system.
 - Provided by `flamethrower_alt_fire_oil.smx`
 - Attribute value is a non-zero number to enable.
 - Requested by Crafting.
 - Applicable to flamethrowers.
 
-`full clip refill after time`
+### `full clip refill after time`
 - Automatically refills the entire clip of a weapon after a set time since the first shot.  Does not affect stored ammo.
 - Provided by `full_clip_refill_after_time.smx`
 - Attribute value is a number indicating the amount of time before the clip is refilled.
 - Requested by Karma Charger and used in his [Plastic Pisstol][] video.
 - Applicable to any weapon with a clip.  Untested on weapons that use the ammo counter as their clip (such as flamethrowers and miniguns).
 
-`keep disguise on attack`
+### `keep disguise on attack`
 - Prevents a Spy from losing their disguise when they attack.  Wrapper for an unusable official attribute.
 - Provided by `keep_disguise_on_attack.smx`
 - Attribute value is non-zero to enable.
 - Requested by Crafting.
 - Applicable to any weapon that can attack, though obviously only works if the player is disguised.
 
-`lunchbox override pickup type`
+### `lunchbox override pickup type`
 - Directly patches the Heavy's lunch item throw behavior to allow specifying various pickups.  Models remain unchanged.
 - Provided by `lunchbox_override_pickup_type.smx`
 - Attribute value is a string specifying an entity class (hardcoded restrictions to `item_healthammokit`, `item_ammopack_*`, and `item_healthkit_*` &mdash; other entity classes may or may not work, remove the checks at your peril).
 - Requested by Crafting.
 - Applicable to Heavy's secondary items.
 
-`mod crit type on hitgroup`
+### `mod crit type on hitgroup`
 - Applies a crit modifier when hitting a specific hitgroup.  Like critting on headshots, but for any weapon.
 - Provided by `mod_crit_type_on_hitgroup.smx`
 - Attribute value is a varstring with the following options:
@@ -152,7 +151,7 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Magnum Opus][] video.
 - Applicable mainly to hitscan weapons.
 
-`mod building health`
+### `mod building health`
 - Sets building maximum health to an arbitrary value.  Probably doesn't work well with buildings past level 1.
 - Provided by `override_building_health.smx`
 - Attribute value is a varstring with the following options:
@@ -162,7 +161,7 @@ Here are a list of weapon attributes in this pack.
 - Requested by Crafting.
 - Applicable to the Engineer's melee weapon.
 
-`mod syringes heal teammates`
+### `mod syringes heal teammates`
 - Syringes heal a fixed amount when hitting teammates.
 - Provided by `projectile_heal_on_teammate_contact.smx`
 - Attribute value is an amount to heal.

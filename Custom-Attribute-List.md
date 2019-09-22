@@ -64,7 +64,7 @@ Here are a list of weapon attributes in this pack.
 - Disables the Spy's Sapper for a period of time after it's been placed on a building.
 - Provided by `attr_sapper_recharge_time.smx`
 - Attribute value is a floating-point number specifying the amount of time the sapper is disabled for.
-- Requested by Karma Charger and used in his Subjugated Saboteur video.
+- Requested by Karma Charger and used in his [Subjugated Saboteur][] video.
 - Only applicable to Sappers.
 
 ### `sapper reprograms buildings`
@@ -73,7 +73,7 @@ Here are a list of weapon attributes in this pack.
 - Attribute value is a varstring with the following options:
   - `sap_time` is the grace period after a building is sapped before the Spy has ownership.  Defaults to 5 seconds.
   - `self_destruct_time` is the grace period before the building is destroyed.  Must be larger than 0.  Defaults to 15.0.  Should probably be moved into a separate attribute.
-- Requested by Karma Charger and used in his Subjugated Saboteur video.
+- Requested by Karma Charger and used in his [Subjugated Saboteur][] video.
 - Only applicable to sappers.
 
 ### `weapon always gibs on kill`
@@ -186,3 +186,4 @@ Here are a list of weapon attributes in this pack.
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
 [Golden Showers]: https://youtu.be/9uKh6NjHprg
 [Medick-Gun]: https://youtu.be/9dMGcuvi5Xc
+[Subjugated Saboteur]: https://youtu.be/reZ_9dEuxfY

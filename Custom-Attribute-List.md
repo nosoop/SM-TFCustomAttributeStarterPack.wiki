@@ -7,7 +7,7 @@ Here are a list of weapon attributes in this pack.
   - `velocity` sets the speed of the cleaver.  Default is 3000 HU.
   - `regen` is the amount of time the weapon is unusable in seconds.  Default is 10s.
 - Requested by Karma Charger and used in his [Magnum Opus][] video.
-- Can be applied to any primary / secondary / melee weapon.
+- Can be applied to any primary / secondary / melee weapon.  Other alt-fire effects (e.g., class skills) may take priority.
 
 ### `custom buff type`
 - Shared plugin that allows plugins to implement their own custom buff type.  This hooks directly into the system, preventing side effects from attempting to work around the game's buffs (flickering buffs, HUD elements, etc.)
@@ -24,7 +24,7 @@ Here are a list of weapon attributes in this pack.
   - `overheal_ratio` is the multiplier of the heal recipient's max health that overheal is set to.  Defaults to 1.5, or 150%.
   - `overheal_duration_mult` is the decay rate of the overheal.  Larger numbers correspond to slower decay.  Defaults to 2.0.
   - `fixed_heal_rate` determines if players are healed at a faster rate when they are out of combat.  Defaults to 1 (enabled).
-- Requested by Karma Charger and is used in his [Der Schmerzschild][] video.
+- Requested by Karma Charger and used in his [Der Schmerzschild][] video.
 - Applied to Mediguns.
 
 ### `disable medic regen while active`
@@ -86,12 +86,12 @@ Here are a list of weapon attributes in this pack.
 ### `cloak debuff time scale`
 - Overrides the game's hardcoded debuff condition reduction amount (e.g., Jarate, bleed, afterburn) while a player is cloaked.
 - Provided by `cloak_debuff_time_scale.smx`
-- Attribute value is a multiplier.  0.5 makes status effects last half as long, 2.0 makes them last twice as long, etc.
+- Attribute value is a multiplier.  0.5 makes status effects last half as long, 2.0 makes them last twice as long, etc.  Default is what the game has it set to (pulled from the game, approx. 52% as of this writing).
 - Requested by Crafting.
 - Applicable to Spy's invis watches.
 
 ### `condition stack on hit`
-- Applies an arbitrary condition for a stackable duration.
+- Applies an arbitrary condition for a stackable duration whenever a player is hurt with this weapon.
 - Provided by `condition_stack_on_hit.smx`
 - Attribute value is a varstring with the following options:
   - `condition` is the condition's integer value to be applied.  Not all conditions are guaranteed to work.
@@ -100,7 +100,7 @@ Here are a list of weapon attributes in this pack.
   - `max_duration` is the maximum duration that can be applied.
   - `additive` determines if the computed duration is added to an existing timer if present.
 - Requested by Karma Charger and used in his [Plastic Pisstol][] and [Golden Showers][] videos.
-- Applicable to any weapon, though particular options indicate intent for ranged weapons.
+- Applicable to any damage-dealing weapon, though particular options indicate intent for ranged weapons.
 
 ### `damage increase mult on hit`
 - Each hit adds to a weapon's damage multiplier.
@@ -159,7 +159,7 @@ Here are a list of weapon attributes in this pack.
   - `dispenser` to set dispenser health.
   - `teleporter_entrance` and `teleporter_exit` to specify teleporter entrance and exit health; both can also be specified with `teleporter`.
 - Requested by Crafting.
-- Applicable to the Engineer's melee weapon.
+- Applicable to melee weapons.
 
 ### `mod syringes heal teammates`
 - Syringes heal a fixed amount when hitting teammates.

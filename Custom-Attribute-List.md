@@ -181,9 +181,24 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and is used in his [Medick-Gun][] video.
 - Only works on Medi-Guns.
 
+### `mult basegrenade explode radius`
+- Modifies the radius of grenade-based projectiles.  This sounds pretty redundant, but this also uniquely works with Jarate-like entities.
+- Provided by `mult_basegrenade_explode_radius.smx`
+- Attribute value specifies the radius multiplier.
+- Requested by Karma Charger and used in an upcoming video.
+- Works on Jarate, Mad Milk, and Gas Passer.  Might also work on the Grenade Launcher, but even stock attributes handle that better.  Wrap Assassin uses a basegrenade (as does the Sandman), but the radius is hardcoded.
+
+### `override projectile energy ball`
+- Spawns Cow Mangler shots.  The game's `override projectile type` can spawn them, but the positioning is wrong and no velocity is set; would need a better patch to fix those issues directly.
+- Provided by `projectile_override_energy_ball.smx`
+- Attribute value is non-zero to enable.
+- Requested by Karma Charger and used in his [Mega Buster][] video.
+- Applicable to any shooting weapon (whatever `override projectile type` supports, probably).
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
 [Golden Showers]: https://youtu.be/9uKh6NjHprg
 [Medick-Gun]: https://youtu.be/9dMGcuvi5Xc
 [Subjugated Saboteur]: https://youtu.be/reZ_9dEuxfY
+[Mega Buster]: https://youtu.be/GRi37o4B1O0

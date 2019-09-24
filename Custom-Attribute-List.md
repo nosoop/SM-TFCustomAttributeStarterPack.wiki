@@ -143,11 +143,11 @@ Here are a list of weapon attributes in this pack.
 - Applicable to Heavy's secondary items.
 
 ### `mod crit type on hitgroup`
-- Applies a crit modifier when hitting a specific hitgroup.  Like critting on headshots, but for any weapon.
+- Applies a crit modifier when hitting a specific hitgroup.  Like critting on headshots, but for any weapon.  And any body part (recognized by the game, anyways).
 - Provided by `mod_crit_type_on_hitgroup.smx`
 - Attribute value is a varstring with the following options:
   - `hitgroup` is the hit group that must be hit to apply the modifier.  See `HITGROUP_*` definitions in [`shareddefs.h`](https://github.com/ValveSoftware/source-sdk-2013/blob/master/mp/src/game/shared/shareddefs.h) from the SDK.
-  - `crit_type` is the critical hit type to set.  `1` for mini-crits, `2` for full crits.
+  - `crit_type` is the critical hit type to set.  `1` for mini-crits, `2` for full crits.  Higher values supercede lower ones (i.e., critboost overrides mini-crits caused by this weapon).
 - Requested by Karma Charger and used in his [Magnum Opus][] video.
 - Applicable mainly to hitscan weapons.
 

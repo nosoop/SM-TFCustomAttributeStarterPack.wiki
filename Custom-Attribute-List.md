@@ -68,7 +68,7 @@ Here are a list of weapon attributes in this pack.
 - Only applicable to Sappers.
 
 ### `sapper reprograms buildings`
-- Converts sapped buildings to the Spy's team after a period of time.  Buildings are destroyed later.  Engineer still has ownership to the building.  Unfit for production use.
+- Converts sapped buildings to the Spy's team after a period of time.  Buildings are destroyed later.  Engineer still has ownership of the building.  Unfit for production use; multiple bugs are present due to the ownership method used.
 - Provided by `attr_sapper_reprograms_buildings.smx`
 - Attribute value is a varstring with the following options:
   - `sap_time` is the grace period after a building is sapped before the Spy has ownership.  Defaults to 5 seconds.

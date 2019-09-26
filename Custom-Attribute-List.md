@@ -193,7 +193,23 @@ Here are a list of weapon attributes in this pack.
 - Provided by `projectile_override_energy_ball.smx`
 - Attribute value is non-zero to enable.
 - Requested by Karma Charger and used in his [Mega Buster][] video.
-- Applicable to any shooting weapon (whatever `override projectile type` supports, probably).
+- Works on any shooting weapon (whatever `override projectile type` supports, probably).
+
+### `airblast projectiles restores health`
+- Airblasting projectiles restores health on the player.
+- Provided by `airblast_projectiles_restores_health.smx`
+- Attribute value is the amount of health to gain.
+- Requested by Karma Charger and used in his [Magic Wand][] video.
+- Works on flamethrowers (including the Dragon's Fury).
+
+### `airblast projectiles adds self condition`
+- Airblasting projectiles adds a specified condition to the airblasting player for a specified duration.
+- Provided by `airblast_projectiles_adds_self_condition.smx`
+- Attribute value is a varstring with the following options:
+  - `condition` is the condition's integer value to be applied.  Not all conditions are guaranteed to work, .
+  - `duration` is the duration the condition is applied for.
+- Requested by Karma Charger and used in his [Magic Wand][] video.
+- Works on flamethrowers (including the Dragon's Fury).
 
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
@@ -202,3 +218,4 @@ Here are a list of weapon attributes in this pack.
 [Medick-Gun]: https://youtu.be/9dMGcuvi5Xc
 [Subjugated Saboteur]: https://youtu.be/reZ_9dEuxfY
 [Mega Buster]: https://youtu.be/GRi37o4B1O0
+[Magic Wand]: https://youtu.be/-ooBMBGXx1Q

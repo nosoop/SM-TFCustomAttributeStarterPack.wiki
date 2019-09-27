@@ -185,7 +185,7 @@ Here are a list of weapon attributes in this pack.
 - Modifies the radius of grenade-based projectiles.  This sounds pretty redundant, but this also uniquely works with Jarate-like entities.
 - Provided by `mult_basegrenade_explode_radius.smx`
 - Attribute value specifies the radius multiplier.
-- Requested by Karma Charger and used in an upcoming video.
+- Requested by Karma Charger and used in his [Truth Fruit][] video.
 - Works on Jarate, Mad Milk, and Gas Passer.  Might also work on the Grenade Launcher, but even stock attributes handle that better.  Wrap Assassin uses a basegrenade (as does the Sandman), but the radius is hardcoded.
 
 ### `override projectile energy ball`
@@ -211,6 +211,22 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Magic Wand][] video.
 - Works on flamethrowers (including the Dragon's Fury).
 
+### `generate rage over time`
+- The player's rage meter automatically fills over time.
+- Provided by `generate_rage_over_time.smx`
+- Attribute value is the amount of time in seconds before the rage meter is filled.
+- Requested by Karma Charger and used in an upcoming video.
+- Works on any weapon.
+
+### `generate rage on damage patch`
+- A bunch of low-level fixes to use the Heavy's `generate rage on damage` attribute without the knockback rage effects.  Sometimes you just want the meter.
+- Provided by `generate_rage_on_dmg_patch.smx`
+- Attribute value is a varstring with the following options:
+  - `disable_knockback` to disable the knockback effect while the Heavy's rage is draining.
+  - `disable_rage_on_damage` to disable the rage gain while dealing damage.  I suppose you can also use the game's `rage_giving_scale` attribute to handle this instead.
+  - `disable_rage_damage_penalty` disables the damage penalty applied to the Minigun while the rage is active.
+- Works on Miniguns.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -219,3 +235,4 @@ Here are a list of weapon attributes in this pack.
 [Subjugated Saboteur]: https://youtu.be/reZ_9dEuxfY
 [Mega Buster]: https://youtu.be/GRi37o4B1O0
 [Magic Wand]: https://youtu.be/-ooBMBGXx1Q
+[Truth Fruit]: https://youtu.be/kbAkwfO6ThA

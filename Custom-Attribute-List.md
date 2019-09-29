@@ -215,7 +215,7 @@ Here are a list of weapon attributes in this pack.
 - The player's rage meter automatically fills over time.
 - Provided by `generate_rage_over_time.smx`
 - Attribute value is the amount of time in seconds before the rage meter is filled.
-- Requested by Karma Charger and used in an upcoming video.
+- Requested by Karma Charger and used in his [Talos][] video.
 - Works on any weapon.
 
 ### `generate rage on damage patch`
@@ -225,7 +225,20 @@ Here are a list of weapon attributes in this pack.
   - `disable_knockback` to disable the knockback effect while the Heavy's rage is draining.
   - `disable_rage_on_damage` to disable the rage gain while dealing damage.  I suppose you can also use the game's `rage_giving_scale` attribute to handle this instead.
   - `disable_rage_damage_penalty` disables the damage penalty applied to the Minigun while the rage is active.
+- Requested by Karma Charger and used in his [Talos][] video.
 - Works on Miniguns.
+
+### `minigun burst shot rage`
+- Custom Heavy minigun rage effect that pauses firing for 1.5 seconds before unloading ammo at a faster rate and higher accuracy for 3 seconds.  Not really suitable for production use &mdash; modifies game attributes directly on a weapon.
+- Provided by `minigun_burst_shot_rage.smx`
+- Attribute value is a varstring with the following options:
+  - `mult_postfiredelay` to control the burst fire rate.
+  - `ammo_per_shot` determines how much ammo is drained per burst shot.
+  - `mult_spread` determines the accuracy of the weapon while in bust mode.
+  - `fire_delay_recharge` determines the starting fire rate immediately after the burst is over.
+  - `recharge_period` determines the amount of time the fire delay takes before it is set back to default.
+- Requested by Karma Charger and used in his [Talos][] video.
+- Works only on Miniguns.
 
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
@@ -236,3 +249,4 @@ Here are a list of weapon attributes in this pack.
 [Mega Buster]: https://youtu.be/GRi37o4B1O0
 [Magic Wand]: https://youtu.be/-ooBMBGXx1Q
 [Truth Fruit]: https://youtu.be/kbAkwfO6ThA
+[Talos]: https://youtu.be/rukYYBqZP4k

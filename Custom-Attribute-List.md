@@ -206,7 +206,7 @@ Here are a list of weapon attributes in this pack.
 - Airblasting projectiles adds a specified condition to the airblasting player for a specified duration.
 - Provided by `airblast_projectiles_adds_self_condition.smx`
 - Attribute value is a varstring with the following options:
-  - `condition` is the condition's integer value to be applied.  Not all conditions are guaranteed to work, .
+  - `condition` is the condition's integer value to be applied.  Not all conditions are guaranteed to work.
   - `duration` is the duration the condition is applied for.
 - Requested by Karma Charger and used in his [Magic Wand][] video.
 - Works on flamethrowers (including the Dragon's Fury).
@@ -240,6 +240,22 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Talos][] video.
 - Works only on Miniguns.
 
+### `crossbow addcond on teammate hit`
+- Crusader's Crossbow effect that applies a condition to teammates hit with the healing bolt.  May require a certain amount of ubercharge to be deducted.
+- Provided by `crossbow_addcond_on_teammate_hit`.
+- Attribute value is a varstring with the following options:
+  - `condition` is a condition index to be applied.
+  - `duration` is an amount of time for the applied condition.
+  - `charge_required` is the amount of charge required and deducted to trigger the condition effect.  Must be a number between [0, 1].
+- Requested by Karma Charger and used in his [Brainteaser][] video.
+- Only applicable to entities that shoot `CTFProjectile_HealingBolt` entities (Crusader's Crossbow).
+
+### `custom drink effect`
+- Shared plugin that allows plugins to implement their own Scout drink type.  This hooks directly into the system.
+- Provided by `attr_buff_override.smx`
+- Attribute value is a string specifying the buff type that is applied.  See the [custom drinks section](Custom-Drinks) for buff implementations.
+- Applied to the Scout's drink items (Bonk!, Crit-a-Cola).
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -250,3 +266,4 @@ Here are a list of weapon attributes in this pack.
 [Magic Wand]: https://youtu.be/-ooBMBGXx1Q
 [Truth Fruit]: https://youtu.be/kbAkwfO6ThA
 [Talos]: https://youtu.be/rukYYBqZP4k
+[Brainteaser]: https://youtu.be/FYqQ_FOiu-4

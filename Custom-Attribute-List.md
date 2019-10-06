@@ -256,6 +256,29 @@ Here are a list of weapon attributes in this pack.
 - Attribute value is a string specifying the buff type that is applied.  See the [custom drinks section](Custom-Drinks) for buff implementations.
 - Applied to the Scout's drink items (Bonk!, Crit-a-Cola).
 
+### `mult energy ring speed`
+- Scales the speed of `tf_projectile_energy_ring` entities.
+- Provided by `energy_ring_speed_mult.smx`
+- Attribute value is a float multiplier on the default speed (1200HU/s).  Note that the game seems to clamp velocity components past around 3600HU, so multipliers past 3.0 may go in unexpected directions.
+- Requested by Karma Charger and used in his [Wunderwaffe DG-2][] video.
+- Only applicable to the Righteous Bison or Pomson, unless another plugin spawns them.
+
+### `energy ring impact effect on destroy`
+- Provides a screen shake and accompanying sound effect when a `tf_projectile_energy_ring` entity is destroyed.  The sound is hardcoded into the plugin.
+- Provided by `energy_ring_impact_effect.smx`
+- Attribute value is a varstring with the following options:
+  - `radius` controls the radius of the shake effect.
+  - `amplitude`, `frequency`, and `duration` are float values that control the properties of the shaking.
+- Requested by Karma Charger and used in his [Wunderwaffe DG-2][] video.
+- Only applicable to the Righteous Bison or Pomson, unless another plugin spawns them.
+
+### `energy ring instakill radius on destroy`
+- Deals 31337 damage to entities that are near a destroyed `tf_projectile_energy_ring` entity.
+- Provided by `energy_ring_instakill_radius.smx`
+- Attribute value is a float value that determines the instakill radius.
+- Requested by Karma Charger and used in his [Wunderwaffe DG-2][] video.
+- Only applicable to the Righteous Bison or Pomson, unless another plugin spawns them.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -267,3 +290,4 @@ Here are a list of weapon attributes in this pack.
 [Truth Fruit]: https://youtu.be/kbAkwfO6ThA
 [Talos]: https://youtu.be/rukYYBqZP4k
 [Brainteaser]: https://youtu.be/FYqQ_FOiu-4
+[Wunderwaffe DG-2]: https://youtu.be/FhnaruSZPfU

@@ -259,7 +259,7 @@ Here are a list of weapon attributes in this pack.
 ### `mult energy ring speed`
 - Scales the speed of `tf_projectile_energy_ring` entities.
 - Provided by `energy_ring_speed_mult.smx`
-- Attribute value is a float multiplier on the default speed (1200HU/s).  Note that the game seems to clamp velocity components past around 3600HU, so multipliers past 3.0 may go in unexpected directions.
+- Attribute value is a float multiplier on the default speed (1200HU/s).  Note that the game seems to clamp velocity components past around 3600HU/s, so multipliers past 3.0 may go in unexpected directions.
 - Requested by Karma Charger and used in his [Wunderwaffe DG-2][] video.
 - Only applicable to the Righteous Bison or Pomson, unless another plugin spawns them.
 
@@ -273,7 +273,7 @@ Here are a list of weapon attributes in this pack.
 - Only applicable to the Righteous Bison or Pomson, unless another plugin spawns them.
 
 ### `energy ring instakill radius on destroy`
-- Deals 31337 damage to entities that are near a destroyed `tf_projectile_energy_ring` entity.
+- Deals 31337 damage to entities that are near a destroyed `tf_projectile_energy_ring` entity.  Effectively the same as [`ubercharge nukes everything in radius`](#ubercharge-nukes-everything-in-radius).
 - Provided by `energy_ring_instakill_radius.smx`
 - Attribute value is a float value that determines the instakill radius.
 - Requested by Karma Charger and used in his [Wunderwaffe DG-2][] video.

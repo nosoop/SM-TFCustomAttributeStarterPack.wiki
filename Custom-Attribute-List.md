@@ -279,6 +279,15 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Wunderwaffe DG-2][] video.
 - Only applicable to the Righteous Bison or Pomson, unless another plugin spawns them.
 
+### `demo charge low gravity`
+- Charging Demomen have their gravity modified, and may optionally have crits while in the air.
+- Provided by `low_gravity_charge.smx`
+- Attribute value is a varstring with the following options:
+  - `gravity` controls the gravity scale.  1.0 for normal gravity.
+  - `low_grav_crits` to enable full crits while in that low gravity state.  Any non-zero number enables it.
+- Requested by Karma Charger and used in his [Air Lock][] video.
+- Only applicable to Demoman secondary items (Shields, mainly).
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -291,3 +300,4 @@ Here are a list of weapon attributes in this pack.
 [Talos]: https://youtu.be/rukYYBqZP4k
 [Brainteaser]: https://youtu.be/FYqQ_FOiu-4
 [Wunderwaffe DG-2]: https://youtu.be/FhnaruSZPfU
+[Air Lock]: https://youtu.be/vn6UvXmHd_w

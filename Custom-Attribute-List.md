@@ -288,6 +288,20 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Air Lock][] video.
 - Only applicable to Demoman secondary items (Shields, mainly).
 
+### `mod crit type vs disguised players`
+- Applies a crit modifier when hitting disguised players.
+- Provided by `mod_crit_type_vs_disguised_players.smx`
+- Attribute value can be set to 1 to apply mini-crits, or 2 for full crits.
+- Requested by Karma Charger and used in his [Wild Hunter][] video.
+- Applicable to any damage-dealing weapon.
+
+### `mod crit type vs sentry targets`
+- Applies a crit modifier when hitting players currently being targeted by a Sentry Gun.  (In the current implementation, the Sentry does not have to be owned by the player, nor does the Sentry need any bullets or rockets.)
+- Provided by `mod_crit_type_vs_sentry_targets.smx`
+- Attribute value can be set to 1 to apply mini-crits, or 2 for full crits.
+- Requested by Karma Charger and used in his [Wild Hunter][] video.
+- Applicable to any damage-dealing weapon.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -301,3 +315,4 @@ Here are a list of weapon attributes in this pack.
 [Brainteaser]: https://youtu.be/FYqQ_FOiu-4
 [Wunderwaffe DG-2]: https://youtu.be/FhnaruSZPfU
 [Air Lock]: https://youtu.be/vn6UvXmHd_w
+[Wild Hunter]: https://youtu.be/W0YcVQyf__A

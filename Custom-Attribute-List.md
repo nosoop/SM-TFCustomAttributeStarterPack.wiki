@@ -302,6 +302,16 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Wild Hunter][] video.
 - Applicable to any damage-dealing weapon.
 
+### `jar is poison`
+- Replacement jar effect.  Applies damage over time that cannot be removed with health packs or healing.  Or anything, really.  Needs a few extra fixes to clear it up on resupply and dying.  Has a purple tint effect when poison damage effect is applied.
+- Provided by `jar_is_poison.smx`
+- Attribute value is a varstring with the following options:
+  - `dmg_per_tick` determines the amount of damage applied per tick.  Must be an integer.
+  - `interval` determines the damage tick interval, in (partial) seconds.
+  - `duration` determines how long the effect lasts.
+- Requested by Karma Charger and used in his [Melf's Magic Poison][] video.
+- Applicable to Jar-based items.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -316,3 +326,4 @@ Here are a list of weapon attributes in this pack.
 [Wunderwaffe DG-2]: https://youtu.be/FhnaruSZPfU
 [Air Lock]: https://youtu.be/vn6UvXmHd_w
 [Wild Hunter]: https://youtu.be/W0YcVQyf__A
+[Melf's Magic Poison]: https://youtu.be/kS9VqBlmiSQ

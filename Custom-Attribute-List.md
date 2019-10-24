@@ -312,6 +312,19 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Melf's Magic Poison][] video.
 - Applicable to Jar-based items.
 
+### `minigun vacuum`
+- Minigun mod that makes primary attack pull enemies in, dealing damage if they are close enough.  Kills with this weapon delete the ragdoll.  Does not include vacuum sound or wind particle effect.
+- Provided by `minigun_vacuum.smx`
+- Attribute value is a varstring with the following options:
+  - `interval` determines the vacuum interval, in (partial) seconds.
+  - `vacuum_range` is the range of the vacuum effect.
+  - `vacuum_pull_factor` is the pull strength of the vacuum.  It's hard to quantify due to friction.
+  - `damage_range` determines the furthest distance that the vacuum can deal damage.
+  - `damage` is the damage per second.
+  - `effect_cone_deg` is the aiming tolerance of the vacuum / damage effect.
+- Requested by Karma Charger and used in his [Enemy Sweeper][] video.
+- Applicable only to miniguns.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -327,3 +340,4 @@ Here are a list of weapon attributes in this pack.
 [Air Lock]: https://youtu.be/vn6UvXmHd_w
 [Wild Hunter]: https://youtu.be/W0YcVQyf__A
 [Melf's Magic Poison]: https://youtu.be/kS9VqBlmiSQ
+[Enemy Sweeper]: https://youtu.be/Md7Lb3sIMGU

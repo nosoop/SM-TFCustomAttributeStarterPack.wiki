@@ -325,6 +325,15 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Enemy Sweeper][] video.
 - Applicable only to miniguns.
 
+### `stack grenade damage custom`
+- A custom grenade damage "stacking" effect.  Damage is increased after direct hits and the effect resets when a grenade explodes without damaging any players (including splash damage).
+- Provided by `stack_grenade_damage_custom.smx`
+- Attribute value is a varstring with the following options:
+  - `add_dmg` is the stackable bonus damage amount as a multiplier of the base damage (e.g., 0.25 means the damage is increased by 25% for each direct hit).
+  - `max_stack` is the maximum times bonus damage can be applied.
+- Requested by Karma Charger and used in his [Primed Directive][] video.
+- Applicable only to Grenade Launchers, probably.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -341,3 +350,4 @@ Here are a list of weapon attributes in this pack.
 [Wild Hunter]: https://youtu.be/W0YcVQyf__A
 [Melf's Magic Poison]: https://youtu.be/kS9VqBlmiSQ
 [Enemy Sweeper]: https://youtu.be/Md7Lb3sIMGU
+[Primed Directive]: https://youtu.be/YXF4OH5R5zk

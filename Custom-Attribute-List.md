@@ -334,6 +334,13 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Primed Directive][] video.
 - Applicable only to Grenade Launchers, probably.
 
+### `tag last enemy hit`
+- Enemies that were hit with a given weapon have a glow outline that is visible through walls and available to the attacker and his teammates.  Not sure what happens when the target is invulnerable.
+- Provided by `tag_last_enemy_hit.smx`
+- Attribute value is the duration of the glow in seconds.
+- Requested by Karma Charger and used in his [Haymaker 5000][] video.
+- Applicable to any damage-dealing weapon.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -351,3 +358,4 @@ Here are a list of weapon attributes in this pack.
 [Melf's Magic Poison]: https://youtu.be/kS9VqBlmiSQ
 [Enemy Sweeper]: https://youtu.be/Md7Lb3sIMGU
 [Primed Directive]: https://youtu.be/YXF4OH5R5zk
+[Haymaker 5000]: https://youtu.be/z4hSXah73OE

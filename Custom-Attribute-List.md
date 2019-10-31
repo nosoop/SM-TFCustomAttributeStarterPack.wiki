@@ -44,12 +44,12 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his Nailgun video.
 - Can be applied to any damage-dealing weapon.
 
-### `banner rage fill multiplier`
-- Multiplies the amount of rage attacks contribute to the given banner.
+### `rage fill multiplier`
+- Multiplies the amount of rage attacks contribute to the given banner.  `banner rage fill multiplier` is a legacy version that only checks banner-based items.
 - Provided by `attr_rage_meter_mult.smx`
-- Attribute value is a multiplier on rage.  Divide the banner's required fill amount to get your damage requirement.
-- Requested by Karma Charger and used in his Merasmus' Private Stash 2.0 video.
-- Only applicable to banners.  A more generalized one for any rage type would be nice.
+- Attribute value is a multiplier on rage.  Divide the rage's required fill amount by the multiplier to get your damage requirement.
+- Requested by Karma Charger and used in his Merasmus' Private Stash 2.0 video, among others.
+- Applicable to any non-wearable items (excludes things like Sniper shields).
 
 ### `rage on headshot`
 - Adds to the rage meter on headshots.
@@ -341,6 +341,24 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Haymaker 5000][] video.
 - Applicable to any damage-dealing weapon.
 
+### `minigun rage creates shield on deploy`
+- Custom minigun attribute that creates the Medic's shield when spun-up.  Drains rage; requires the game's `generate rage on damage` attribute to be applied.
+- Provided by `minigun_rage_projectile_shield.smx`
+- Attribute value is a varstring with the following options:
+  - `level` is the shield level; 1 for the small shield and 2 for the upgraded one.
+  - `min_rage` is the normalized (0.0 to 1.0) amount of rage required to activate the shield and start draining.
+  - `rage_cancelable` is 1 if rage should be canceled when the weapon is idle.
+  - `rage_redeployable` is 1 if the minigun can redeploy the shield when spun up and already draining.
+- Requested by Karma Charger and used in his [Sphere][] video.
+- Applicable to Miniguns.
+
+### `preserve rage`
+- Retains an amount of rage on death, if it wasn't actively draining at the time.
+- Provided by `preserve_rage.smx`
+- Attribute value is the percentage amount (0 to 100) of rage that should be preserved.  If multiple weapons have `preserve rage`, the minimum non-zero amount is kept.
+- Requested by Karma Charger and used in his [Sphere][] video.
+- Applicable to non-wearable weapons.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -359,3 +377,4 @@ Here are a list of weapon attributes in this pack.
 [Enemy Sweeper]: https://youtu.be/Md7Lb3sIMGU
 [Primed Directive]: https://youtu.be/YXF4OH5R5zk
 [Haymaker 5000]: https://youtu.be/z4hSXah73OE
+[Sphere]: https://youtu.be/qh9h6PnKztE

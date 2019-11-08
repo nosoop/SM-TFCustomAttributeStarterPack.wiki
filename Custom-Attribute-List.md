@@ -359,6 +359,27 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Sphere][] video.
 - Applicable to non-wearable weapons.
 
+### `projectile upgrades buildings`
+- Projectile upgrades friendly buildings that it collides with.
+- Provided by `projectile_upgrades_buildings.smx`
+- Attribute value is the amount of metal deducted from your metal count and added to the building.  Will use all remaining metal if the value is greater than the amount of metal currently available.
+- Requested by Karma Charger and used in his [Attitude Adjuster][] video.
+- Applicable to projectile-firing weapons.
+
+### `weapon unsap metal cost`
+- Dealing damage to sappers with this weapon requires metal.  You'll probably also want the game's `damage applies to sappers` attribute.
+- Provided by `unsap_metal_cost.smx`
+- Attribute value is the amount of metal deducted when hitting a sapped building.
+- Requested by Karma Charger and used in his [Attitude Adjuster][] video.
+- Applicable to damage-dealing weapons.
+
+### `mult damage vs sappers`
+- Applies a modifier on sapper damage.  Note that this stacks on top of the game's `dmg bonus vs buildings` attribute.  Will also probably want `damage applies to sappers` here.
+- Provided by `mult_damage_vs_sappers.smx`
+- Attribute value is the damage multiplier on sappers.
+- Requested by Karma Charger and used in his [Attitude Adjuster][] video.
+- Applicable to damage-dealing weapons.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -378,3 +399,4 @@ Here are a list of weapon attributes in this pack.
 [Primed Directive]: https://youtu.be/YXF4OH5R5zk
 [Haymaker 5000]: https://youtu.be/z4hSXah73OE
 [Sphere]: https://youtu.be/qh9h6PnKztE
+[Attitude Adjuster]: https://youtu.be/1ki3mSQ3oNA

@@ -380,6 +380,13 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Attitude Adjuster][] video.
 - Applicable to damage-dealing weapons.
 
+### `pull target on hit`
+- Applies a force on the victim in the direction of the attacking player when damaged (by anything besides bleeding and burning).  Any existing velocity on the target is removed.
+- Provided by `pull_target_on_hit.smx`
+- Attribute value is the pull velocity.
+- Requested by Karma Charger and used in his [Harmony of Repair][] video.
+- Applicable to damage-dealing weapons.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -400,3 +407,4 @@ Here are a list of weapon attributes in this pack.
 [Haymaker 5000]: https://youtu.be/z4hSXah73OE
 [Sphere]: https://youtu.be/qh9h6PnKztE
 [Attitude Adjuster]: https://youtu.be/1ki3mSQ3oNA
+[Harmony of Repair]: https://youtu.be/ukRnE3nVzgc

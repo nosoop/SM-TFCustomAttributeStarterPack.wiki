@@ -381,7 +381,7 @@ Here are a list of weapon attributes in this pack.
 - Applicable to damage-dealing weapons.
 
 ### `pull target on hit`
-- Applies a force on the victim in the direction of the attacking player when damaged (by anything besides bleeding and burning).  Any existing velocity on the target is removed.
+- Applies a force on the victim in the direction of the attacking player when damaged (by anything besides bleeding and burning).  Any existing velocity on the target is removed.  Target also receives `TF_COND_LOST_FOOTING`, making them slide towards the attacking player.
 - Provided by `pull_target_on_hit.smx`
 - Attribute value is the pull velocity.
 - Requested by Karma Charger and used in his [Harmony of Repair][] video.

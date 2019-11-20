@@ -400,6 +400,15 @@ Here are a list of weapon attributes in this pack.
 - Attribute value is a multiplier on the buff effect's radius.
 - Applicable to the Soldier's banner items.
 
+### `sniper weapon rate mod on hit`
+- Clicking on an enemy while zoomed in and fully charged with a Sniper Rifle applies a firing and reload rate modifier to the selected player (if they take damage).  `sniper weapon rate mod on hit ally` is also available to apply the same modifiers to teammates.
+- Provided by `sniper_weapon_rate_aim_target.smx`
+- Attribute value is a varstring with the following options:
+  - `scale` is the modifier (values smaller than one are shorter delays between reload / shots).
+  - `duration` is the effect duration.
+- Requested by Karma Charger and used in his [Moonbeam 2.0][] video.
+- Applicable to the Sniper Rifle.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -421,3 +430,4 @@ Here are a list of weapon attributes in this pack.
 [Sphere]: https://youtu.be/qh9h6PnKztE
 [Attitude Adjuster]: https://youtu.be/1ki3mSQ3oNA
 [Harmony of Repair]: https://youtu.be/ukRnE3nVzgc
+[Moonbeam 2.0]: https://youtu.be/PBQ6ikBjEPo

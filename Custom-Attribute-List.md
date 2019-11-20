@@ -387,6 +387,12 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Harmony of Repair][] video.
 - Applicable to damage-dealing weapons.
 
+### `mult soldier custom buff range`
+- Adds the ability to modify the custom buff effect range.  This does not modify the range on default buff effects (that is, you'll need a `custom buff type` attribute applied).
+- Provided by `attr_buff_override.smx`
+- Attribute value is a multiplier on the buff effect's radius.
+- Applicable to the Soldier's banner items.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc

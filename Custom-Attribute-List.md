@@ -181,6 +181,13 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and is used in his [Medick-Gun][] video.
 - Only works on Medi-Guns.
 
+### `jar is bleed on hit`
+- Jar has a custom condition where players that are hit will bleed (similar to Gas Passer).
+- Provided by `jar_is_bleed_on_hit.smx`
+- Attribute value is bleed duration.
+- Requested by Karma Charger and used in his [Truth Fruit][] video.
+- Works on Jarate, Mad Milk, and Gas Passer.
+
 ### `mult basegrenade explode radius`
 - Modifies the radius of grenade-based projectiles.  This sounds pretty redundant, but this also uniquely works with Jarate-like entities.
 - Provided by `mult_basegrenade_explode_radius.smx`

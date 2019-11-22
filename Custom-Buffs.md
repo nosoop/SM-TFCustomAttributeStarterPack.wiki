@@ -18,4 +18,12 @@ The names are used for the `custom buff type` attribute specified in the [Custom
 - Provided by `sniper_rage_smokeout_spies.smx`
 - Requested by Karma Charger and used in his Essendon Eliminator video.
 
+### `tag enemies on hit`
+- Gives owner and surrounding players the ability to make enemy outlines visible through walls on hit.
+- Provided by `buff_enable_tag_players.smx`
+- Has an attribute `buff tag enemies on hit`, which is a varstring with the following option:
+  - `duration` in seconds determining how long the glow outline lasts.
+- Requested by Karma Charger and used in his [Public Address][] video.
+
 [Call To Arms]: https://youtu.be/E2ASCvajZ6M
+[Public Address]: https://youtu.be/AUWnnZpqzPw

@@ -409,6 +409,26 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Moonbeam 2.0][] video.
 - Applicable to the Sniper Rifle.
 
+### `minigun has custom radial buff`
+- The minigun provides a custom condition to nearby players while it is revved up with ammo.
+- Provided by `minigun_radial_buff.smx`
+- Attribute value is a varstring with the following options:
+  - `radius` is the maximum distance a teammate can be to receive the buff.
+  - `condition` is a condition index to be applied.
+  - `duration` is the effect duration.
+- Requested by Karma Charger and used in his [Drive By][] video.
+- Applicable to miniguns.
+
+### `weapon rate buff ally`
+- The owner can hit teammates to provide them with a short firing and reload speed bonus.
+- Provided by `weapon_rate_buff_ally.smx`
+- Attribute value is a varstring with the following options:
+  - `scale` is the weapon rate buff scale (numbers less than 1.0 increase firing / reload speed)
+  - `duration` is the effect duration.
+- Requested by Karma Charger and used in his [Backfill Backslap][] video.
+- Applicble to melee weapons.
+
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -431,3 +451,5 @@ Here are a list of weapon attributes in this pack.
 [Attitude Adjuster]: https://youtu.be/1ki3mSQ3oNA
 [Harmony of Repair]: https://youtu.be/ukRnE3nVzgc
 [Moonbeam 2.0]: https://youtu.be/PBQ6ikBjEPo
+[Drive By]: https://youtu.be/MR0jM-ah85s
+[Backfill Backslap]: https://youtu.be/pKyBjQIVeEE

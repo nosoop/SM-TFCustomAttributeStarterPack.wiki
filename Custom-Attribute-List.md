@@ -257,11 +257,11 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Brainteaser][] video.
 - Only applicable to entities that shoot `CTFProjectile_HealingBolt` entities (Crusader's Crossbow).
 
-### `custom drink effect`
-- Shared plugin that allows plugins to implement their own Scout drink type.  This hooks directly into the system.
-- Provided by `attr_buff_override.smx`
-- Attribute value is a string specifying the buff type that is applied.  See the [custom drinks section](Custom-Drinks) for buff implementations.
-- Applied to the Scout's drink items (Bonk!, Crit-a-Cola).
+### `custom lunchbox effect`
+- Shared plugin that allows plugins to implement their own callback after using a Scout drink or a Heavy consumable.  This hooks directly into the system.  `custom drink effect` is an alias of the attribute name for backwards compatibility as this originally only supported the former.
+- Provided by `custom_lunchbox_effect.smx`
+- Attribute value is a string specifying the buff type that is applied.  See the [custom lunchbox effects section](Custom-Lunchbox-Effects) for buff implementations.
+- Applied to the Scout's drink secondary items (Bonk!, Crit-a-Cola) and Heavy consumable secondary items (Sandvich, Dalokohs, etc.).
 
 ### `mult energy ring speed`
 - Scales the speed of `tf_projectile_energy_ring` entities.

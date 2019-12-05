@@ -1,6 +1,6 @@
-These are the custom drink effects available in this pack.
+These are the custom lunchbox effects available in this pack.
 
-The names are used for the `custom drink effect` attribute specified in the [Custom Attribute List](Custom-Attribute-List).
+The names are used for the `custom lunchbox effect` attribute specified in the [Custom Attribute List](Custom-Attribute-List).
 
 ### `sugar frenzy`
 - Gives the user a modified firing rate, a modified reload rate, and a modified move speed for a given duration.

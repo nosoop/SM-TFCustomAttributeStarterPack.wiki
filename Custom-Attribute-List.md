@@ -164,8 +164,10 @@ Here are a list of weapon attributes in this pack.
 ### `mod syringes heal teammates`
 - Syringes heal a fixed amount when hitting teammates.
 - Provided by `projectile_heal_on_teammate_contact.smx`
-- Attribute value is an amount to heal.
-- Should work on projectile weapons, but mostly tested with Syringes.
+- Attribute value is a varstring with the following options:
+  - `amount` is the amount of health to provide on hit.
+  - `overheal_max` is the overheal ratio to heal up to.  0.0 means no overheal, 0.5 for 150% of health, etc.
+- Only works on Syringes.  Changing the supported class names may allow other projectiles to support healing.
 
 ### `medigun drains health`
 - Medigun can latch onto enemies and healing any target drains their health.  Note that damaging teammates requires setting `mp_friendlyfire` to "1".  Gain 10% Ubercharge for every player killed.

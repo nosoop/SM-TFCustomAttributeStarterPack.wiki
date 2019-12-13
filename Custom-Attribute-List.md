@@ -412,7 +412,7 @@ Here are a list of weapon attributes in this pack.
 - Applicable to the Sniper Rifle.
 
 ### `minigun has custom radial buff`
-- The minigun provides a custom condition to nearby players while it is revved up with ammo.
+- The minigun provides a game condition to nearby players while it is revved up with ammo.
 - Provided by `minigun_radial_buff.smx`
 - Attribute value is a varstring with the following options:
   - `radius` is the maximum distance a teammate can be to receive the buff.
@@ -428,7 +428,7 @@ Here are a list of weapon attributes in this pack.
   - `scale` is the weapon rate buff scale (numbers less than 1.0 increase firing / reload speed)
   - `duration` is the effect duration.
 - Requested by Karma Charger and used in his [Backfill Backslap][] video.
-- Applicble to melee weapons.
+- Applicable to melee weapons.
 
 
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ

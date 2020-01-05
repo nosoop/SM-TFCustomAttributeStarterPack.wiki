@@ -431,10 +431,18 @@ Here are a list of weapon attributes in this pack.
 - Applicable to melee weapons.
 
 ### `mod crit type on target condition`
-- Applies a crit modifier if the target player is under a specific condition.
+- Applies a crit modifier if the target player is under a specific condition.  The weapon must be active.
 - Provided by `mod_crit_type_vs_condition.smx`
 - Attribute value is a varstring with the following options:
   - `condition` that the target must be in, as an integer value.
+  - `crit_type` is the critical hit type to set.  `1` for mini-crits, `2` for full crits.
+- Applicable to damage-dealing weapons.
+
+### `mod crit type on attacker condition`
+- Applies a crit modifier if the attacker / weapon owner is under a specific condition.  The weapon must be active.
+- Provided by `mod_crit_type_vs_condition.smx`
+- Attribute value is a varstring with the following options:
+  - `condition` that the attacker must be in, as an integer value.
   - `crit_type` is the critical hit type to set.  `1` for mini-crits, `2` for full crits.
 - Applicable to damage-dealing weapons.
 

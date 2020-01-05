@@ -209,7 +209,7 @@ Here are a list of weapon attributes in this pack.
 - Provided by `airblast_projectiles_restores_health.smx`
 - Attribute value is the amount of health to gain.
 - Requested by Karma Charger and used in his [Magic Wand][] video.
-- Works on flamethrowers (including the Dragon's Fury).
+- Works on flamethrowers (including the Dragon's Fury).  Works well with the `airblast_destroy_projectile` attribute.
 
 ### `airblast projectiles adds self condition`
 - Airblasting projectiles adds a specified condition to the airblasting player for a specified duration.
@@ -218,7 +218,7 @@ Here are a list of weapon attributes in this pack.
   - `condition` is the condition's integer value to be applied.  Not all conditions are guaranteed to work.
   - `duration` is the duration the condition is applied for.
 - Requested by Karma Charger and used in his [Magic Wand][] video.
-- Works on flamethrowers (including the Dragon's Fury).
+- Works on flamethrowers (including the Dragon's Fury).  Works well with the `airblast_destroy_projectile` attribute.
 
 ### `generate rage over time`
 - The player's rage meter automatically fills over time.

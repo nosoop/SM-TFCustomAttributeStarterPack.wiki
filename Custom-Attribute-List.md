@@ -86,7 +86,7 @@ Here are a list of weapon attributes in this pack.
 ### `cloak debuff time scale`
 - Overrides the game's hardcoded debuff condition reduction amount (e.g., Jarate, bleed, afterburn) while a player is cloaked.
 - Provided by `cloak_debuff_time_scale.smx`
-- Attribute value is a multiplier.  0.5 makes status effects last half as long, 2.0 makes them last twice as long, etc.  Default is what the game has it set to (pulled from the game, approx. 52% as of this writing).
+- Attribute value is a multiplier.  0.5 makes status effects last half as long, 2.0 makes them last twice as long, etc.  Default is what the game has it set to (pulled from the game, approx. 0.57 as of this writing; the game implements it as a fixed time decrease of 0.75 seconds per game tick).
 - Requested by Crafting.
 - Applicable to Spy's invis watches.
 

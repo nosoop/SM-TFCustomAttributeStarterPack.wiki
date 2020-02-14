@@ -446,6 +446,19 @@ Here are a list of weapon attributes in this pack.
   - `crit_type` is the critical hit type to set.  `1` for mini-crits, `2` for full crits.
 - Applicable to damage-dealing weapons.
 
+### `syringegun poison on hit`
+- Custom damage mode that is triggered with secondary attack while the Medic's primary is active.  Applies damage over time that cannot be removed with health packs or healing.  Consecutive hits stack the duration of the effect.
+- Provided by `syringegun_poison_on_hit.smx`
+- Attribute value is a varstring with the following options:
+  - `buff_duration` is the window of time that the Medic can deal poison damage.
+  - `duration` is the duration of poison that is added on hit.
+  - `max_duration` is the maximum duration of poison.
+  - `dmg_per_tick` is the amount of damage inflicted per poison tick.
+  - `dmg_tick_interval` is the time between poison ticks.
+  - `min_charge` is the amount of charge required to trigger the effect, where 0.0 to 1.0 corresponds to 0% to 100% charge.
+- Requested by Karma Charger and used in his [Leidwerfer][] video.
+- Applicable to Medic primary weapons.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -470,3 +483,4 @@ Here are a list of weapon attributes in this pack.
 [Moonbeam 2.0]: https://youtu.be/PBQ6ikBjEPo
 [Drive By]: https://youtu.be/MR0jM-ah85s
 [Backfill Backslap]: https://youtu.be/pKyBjQIVeEE
+[Leidwerfer]: https://youtu.be/X9WX_NKUCt0

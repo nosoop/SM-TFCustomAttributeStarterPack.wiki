@@ -461,6 +461,7 @@ Here are a list of weapon attributes in this pack.
 
 ### `weapon overheat`
 - Firing a weapon in quick succession will force it to be disabled for a period of time.
+- Provided by `weapon_overheat.smx`
 - Attribute value is a varstring with the following options: 
   - `heat_rate` is the percentage amount of overheat applied per instance of weapon fire (for flamethrowers it's per game tick) &mdash; 1.0 is 100%
   - `cooldown` is the duration the weapon is disabled once max overheat is reached
@@ -472,6 +473,15 @@ Here are a list of weapon attributes in this pack.
 - A ConVar `cattr_overheat_meter_mode` is available to globally configure the overheat HUD display.
 - Requested by The Great Weegee.
 - Applicable to all weapons.
+
+### `spontaneous explode at aim`
+- A spontaneous explosion instantly materializes where the cursor is positioned, using the massive explosion from MvM.  The shaking is stronger the closer the explosion is.
+- Provided by `spontaneous_explode.smx`
+- Attribute value is a varstring with the following options:
+  - `radius` determines the explosion radius.
+  - `damage` determines the amount of damage applied to entities within the explosion radius.
+- Requested by Karma Charger and used in his [Dead Finger Mark II][] video.
+- Applicable to non-melee weapons with attacking capabilities.
 
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
@@ -498,3 +508,4 @@ Here are a list of weapon attributes in this pack.
 [Drive By]: https://youtu.be/MR0jM-ah85s
 [Backfill Backslap]: https://youtu.be/pKyBjQIVeEE
 [Leidwerfer]: https://youtu.be/X9WX_NKUCt0
+[Dead Finger Mark II]: https://youtu.be/Mvpt67-30m8

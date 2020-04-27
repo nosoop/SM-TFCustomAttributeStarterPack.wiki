@@ -5,7 +5,7 @@ The names are used for the `custom buff type` attribute specified in the [Custom
 ### `crit-banner`
 - Gives owner and surrounding players the crit boosted and marked for death conditions.
 - Provided by `buff_crit_and_mark_for_death.smx`
-- Requested by Karma Charger and used in his Merasmus' Private Stash 2.0 video.
+- Requested by Karma Charger and used in his [Merasmus' Private Stash 2.0][] video.
 
 ### `rocket-aiming-control`
 - Gives owner the ability to control rockets they own.
@@ -16,7 +16,7 @@ The names are used for the `custom buff type` attribute specified in the [Custom
 ### `spy smokeout`
 - Gives owner the ability to see a smoke effect on disguised Spies.
 - Provided by `sniper_rage_smokeout_spies.smx`
-- Requested by Karma Charger and used in his Essendon Eliminator video.
+- Requested by Karma Charger and used in his [Essendon Eliminator][] video.
 
 ### `tag enemies on hit`
 - Gives owner and surrounding players the ability to make enemy outlines visible through walls on hit.
@@ -27,3 +27,5 @@ The names are used for the `custom buff type` attribute specified in the [Custom
 
 [Call To Arms]: https://youtu.be/E2ASCvajZ6M
 [Public Address]: https://youtu.be/AUWnnZpqzPw
+[Merasmus' Private Stash 2.0]: https://youtu.be/S8jiptUPMSs
+[Essendon Eliminator]: https://youtu.be/qr6ktjLjLwM

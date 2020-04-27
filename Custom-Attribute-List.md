@@ -41,14 +41,14 @@ Here are a list of weapon attributes in this pack.
   - `move_ratio` sets the max speed multiplier on the target player.  Default is 0.5, or half speed.
   - `slow_add_time` is the amount of slow time added per hit.  Defaults to 1 second.
   - `slow_max_time` is the maximum amount of slow time applied to a player.  Defaults to 5 seconds.
-- Requested by Karma Charger and used in his Nailgun video.
+- Requested by Karma Charger and used in his [Nailgun][] video.
 - Can be applied to any damage-dealing weapon.
 
 ### `rage fill multiplier`
 - Multiplies the amount of rage attacks contribute to the given banner.  `banner rage fill multiplier` is a legacy version that only checks banner-based items.
 - Provided by `attr_rage_meter_mult.smx`
 - Attribute value is a multiplier on rage.  Divide the rage's required fill amount by the multiplier to get your damage requirement.
-- Requested by Karma Charger and used in his Merasmus' Private Stash 2.0 video, among others.
+- Requested by Karma Charger and used in his [Merasmus' Private Stash 2.0][] video, among others.
 - Applicable to any non-wearable items (excludes things like Sniper shields).
 
 ### `rage on headshot`
@@ -57,7 +57,7 @@ Here are a list of weapon attributes in this pack.
 - Attribute value is a varstring with the following options:
   - `add_while_draining` determines if rage can be added to a currently active meter.  Defaults to 0 (false).
   - `amount` is the amount of rage to add to the meter.  Maximum rage is 100.0.
-- Requested by Karma Charger and used in his Essendon Eliminator video.
+- Requested by Karma Charger and used in his [Essendon Eliminator][] video.
 - Only applicable to Sniper Rifles, and I *think* they need to support rage.
 
 ### `sapper recharge time`
@@ -509,3 +509,6 @@ Here are a list of weapon attributes in this pack.
 [Backfill Backslap]: https://youtu.be/pKyBjQIVeEE
 [Leidwerfer]: https://youtu.be/X9WX_NKUCt0
 [Dead Finger Mark II]: https://youtu.be/Mvpt67-30m8
+[Essendon Eliminator]: https://youtu.be/qr6ktjLjLwM
+[Merasmus' Private Stash 2.0]: https://youtu.be/S8jiptUPMSs
+[Nailgun]: https://youtu.be/G3dS04o3qNU

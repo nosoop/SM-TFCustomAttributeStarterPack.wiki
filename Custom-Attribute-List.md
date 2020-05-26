@@ -483,6 +483,13 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Dead Finger Mark II][] video.
 - Applicable to non-melee weapons with attacking capabilities.
 
+### `sniper rifle zoomed reload`
+- Sniper rifles with this attribute set can be reloaded without unscoping, much like the effect while in the Hitman's Heatmaker's "Focus" mode.
+- Provided by `disable_sniper_unzoom.smx`
+- Attribute value is a non-zero value to enable.
+- Requested by Karma Charger and used in his [County Killer][] video.
+- Applicable to Sniper Rifles.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -512,3 +519,4 @@ Here are a list of weapon attributes in this pack.
 [Essendon Eliminator]: https://youtu.be/qr6ktjLjLwM
 [Merasmus' Private Stash 2.0]: https://youtu.be/S8jiptUPMSs
 [Nailgun]: https://youtu.be/G3dS04o3qNU
+[County Killer]: https://youtu.be/X6h1lnoUaS4

@@ -25,7 +25,14 @@ The names are used for the `custom buff type` attribute specified in the [Custom
   - `duration` in seconds determining how long the glow outline lasts.
 - Requested by Karma Charger and used in his [Public Address][] video.
 
+### `sniper rifle full auto`
+- Gives owner a faster reload rate on the rage-granting item.  Only really applicable to Sniper Rifles.  Maybe Miniguns as well?
+- Provided by `sniper_rage_buff_reload.smx`
+- Has an attribute `sniper rifle full auto rate`, which is a multiplier on reload time (internally, it applies the `faster reload rate` attribute on the player while the weapon is active).
+- Requested by Karma Charger and used in his [County Killer][] video.
+
 [Call To Arms]: https://youtu.be/E2ASCvajZ6M
 [Public Address]: https://youtu.be/AUWnnZpqzPw
 [Merasmus' Private Stash 2.0]: https://youtu.be/S8jiptUPMSs
 [Essendon Eliminator]: https://youtu.be/qr6ktjLjLwM
+[County Killer]: https://youtu.be/X6h1lnoUaS4

@@ -45,7 +45,7 @@ Here are a list of weapon attributes in this pack.
 - Can be applied to any damage-dealing weapon.
 
 ### `rage fill multiplier`
-- Multiplies the amount of rage attacks contribute to the given banner.  `banner rage fill multiplier` is a legacy version that only checks banner-based items.
+- Multiplies the amount of rage that damage provides to the rage meter.  `banner rage fill multiplier` is a legacy version that only checks banner-based items.
 - Provided by `attr_rage_meter_mult.smx`
 - Attribute value is a multiplier on rage.  Divide the rage's required fill amount by the multiplier to get your damage requirement.
 - Requested by Karma Charger and used in his [Merasmus' Private Stash 2.0][] video, among others.

@@ -490,6 +490,13 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [County Killer][] video.
 - Applicable to Sniper Rifles.
 
+### `disorient on hit`
+- Dealing damage with this weapon causes the victim's view to shift randomly.
+- Provided by `disorient_on_hit.smx`
+- Attribute value is a factor in the range 0 to 1 that defines the maximum amount the view can be shifted.  A value of 1 indicates that the view can be shifted by a max of 90 degrees in pitch and yaw.
+- Requested by Karma Charger and used in his [Supply Chain][] video.
+- Applicable to damage-dealing weapons.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -520,3 +527,4 @@ Here are a list of weapon attributes in this pack.
 [Merasmus' Private Stash 2.0]: https://youtu.be/S8jiptUPMSs
 [Nailgun]: https://youtu.be/G3dS04o3qNU
 [County Killer]: https://youtu.be/X6h1lnoUaS4
+[Supply Chain]: https://youtu.be/jx27FOdvR9E

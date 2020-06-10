@@ -11,4 +11,12 @@ The names are used for the `custom lunchbox effect` attribute specified in the [
   - `mult_movespeed` determines the player's move speed while buffed.
 - Requested by Karma Charger and used in his [Bonk! Sugar Frenzy][] video.
 
+### `mod crit chance`
+- Applies a modified crit chance to the user for a given duration.  Internally, this applies an instance of the `mult_crit_chance` attribute class.  In all honesty, I find it hard to tell the difference myself, at least not without some dumb hacks to tweak the crit handling.
+- Provides an attribute `mod crit chance lunch properties`, which is a varstring with the following options:
+  - `duration` is the amount of time the buff is applied.
+  - `scale` is the crit modifier.  Better have a good understanding of how random crits work!
+- Requested by Karma Charger and used in his [Banana Blast!][] video.
+
 [Bonk! Sugar Frenzy]: https://youtu.be/6wL2LQTYh_Y
+[Banana Blast!]: https://youtu.be/LcsAOPHU6I0

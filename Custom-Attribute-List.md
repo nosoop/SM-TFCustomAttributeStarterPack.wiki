@@ -497,6 +497,13 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Supply Chain][] video.
 - Applicable to damage-dealing weapons.
 
+### `mult basegrenade direct radius`
+- Direct hits with grenades have their blast radius scaled.
+- Provided by `mult_basegrenade_explode_radius.smx`
+- Attribute value specifies the radius multiplier.
+- Requested by Crafting.
+- Applicable to the Demoman's grenade launchers.  
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc

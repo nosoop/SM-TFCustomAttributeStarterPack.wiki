@@ -1,6 +1,8 @@
 These are the custom buff types available in this pack.
 
-The names are used for the `custom buff type` attribute specified in the [Custom Attribute List](Custom-Attribute-List).
+The names are used as the values for the `custom buff type` attribute specified in the [Custom Attribute List](Custom-Attribute-List).
+
+`attr_buff_override.smx` must be running in addition to the providing plugins below.
 
 ### `crit-banner`
 - Gives owner and surrounding players the crit boosted and marked for death conditions.

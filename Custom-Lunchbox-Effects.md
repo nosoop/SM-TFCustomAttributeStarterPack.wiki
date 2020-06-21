@@ -1,6 +1,8 @@
 These are the custom lunchbox effects available in this pack.
 
-The names are used for the `custom lunchbox effect` attribute specified in the [Custom Attribute List](Custom-Attribute-List).
+The names are used as the values for the `custom lunchbox effect` attribute specified in the [Custom Attribute List](Custom-Attribute-List).
+
+`custom_lunchbox_effect.smx` must be running in addition to the providing plugins below.
 
 ### `sugar frenzy`
 - Gives the user a modified firing rate, a modified reload rate, and a modified move speed for a given duration.

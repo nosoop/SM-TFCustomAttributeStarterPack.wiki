@@ -16,9 +16,13 @@ In most cases, I provide precompiled plugins [in the releases section](https://g
 
 > An error "Exception reported: Invalid Handle 0" is reported when trying to load a plugin on Windows.  Topmost entry in the stack trace is `DHookEnableDetour`.
 
-Due to the byte-based signature lookup on Windows, multiple plugins cannot detour the same function.  Remove other plugins that hook the same function for now.
+That generally indicates a failure to retrieve a signature.
 
-This shouldn't be happening anymore, but it may happen again as new plugins are written and detouring functions that are already being detoured.
+One of the causes is that due to the byte-based signature lookup on Windows, multiple plugins cannot detour the same function.  Remove other plugins that hook the same function for now.  This shouldn't be happening anymore, but it may happen again as new plugins are written and detouring functions that are already being detoured.
+
+The alternate cause is that no signature is provided at all.
+
+I try to provide Windows signatures when I can, but some plugins are designed for Linux first depending on the client, and porting over to Windows isn't always successful without redesigning the plugin.
 
 ## Starter Pack
 

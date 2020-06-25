@@ -20,9 +20,11 @@ That generally indicates a failure to retrieve a signature.
 
 One of the causes is that due to the byte-based signature lookup on Windows, multiple plugins cannot detour the same function.  Remove other plugins that hook the same function for now.  This shouldn't be happening anymore, but it may happen again as new plugins are written and detouring functions that are already being detoured.
 
-The alternate cause is that no signature is provided at all.
+Another cause is that no signature is provided at all.
 
-I try to provide Windows signatures when I can, but some plugins are designed for Linux first depending on the client, and porting over to Windows isn't always successful without redesigning the plugin.
+I try to provide Windows signatures when I can, but some plugins are designed for Linux first depending on the client, and porting over to Windows isn't always successful without redesigning the plugin.  This is primarily due to Windows builds not having named symbols for signatures (using byte pattern matching instead, a.k.a. "bytesigs").
+
+The third cause is that a game update broke bytesigs.
 
 ## Starter Pack
 

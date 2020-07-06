@@ -12,17 +12,19 @@ You may also want to refer to the following other resources:
 
 > I can't find the compiled `.smx` files, only `.sp`.
 
-In most cases, I provide precompiled plugins [in the releases section](https://github.com/nosoop/SM-TFCustAttr/releases).  For other repositories, the link to that section is right above the file listing on the main repository view.
+In most cases, I provide precompiled plugins [in the releases section](https://github.com/nosoop/SM-TFCustomAttributeStarterPack/releases).  For other repositories, the link to that section is right above the file listing on the main repository view.
+
+For the starter pack specifically, the builds may be outdated.  There aren't automatically generated release artifacts (yet), so it's highly recommended to learn how to build from source.
 
 > An error "Exception reported: Invalid Handle 0" is reported when trying to load a plugin on Windows.  Topmost entry in the stack trace is `DHookEnableDetour`.
 
-That generally indicates a failure to retrieve a signature.
+That generally indicates a failure to retrieve a signature.  The tl;dr of it is that supporting Windows is a hassle.
 
-One of the causes is that due to the byte-based signature lookup on Windows, multiple plugins cannot detour the same function.  Remove other plugins that hook the same function for now.  This shouldn't be happening anymore, but it may happen again as new plugins are written and detouring functions that are already being detoured.
+One of the causes is that due to the byte-based signature lookup on Windows, multiple plugins cannot detour the same function.  Remove other plugins that hook the same function for now.  This shouldn't be happening any more within the starter pack itself, but it may happen again as new plugins are written and detouring functions that are already being detoured.  You may also run into this issue running attribute plugins from other sources, or if you've ended up installing multiple instances of the same plugin.
 
 Another cause is that no signature is provided at all.
 
-I try to provide Windows signatures when I can, but some plugins are designed for Linux first depending on the client, and porting over to Windows isn't always successful without redesigning the plugin.  This is primarily due to Windows builds not having named symbols for signatures (using byte pattern matching instead, a.k.a. "bytesigs").
+I try to provide Windows signatures when I can, but some plugins are designed for Linux first, depending on the end-user that paid me to develop it, and porting over to Windows isn't always successful without completely redesigning the plugin.  This is primarily due to Windows builds not having named symbols for signatures (using byte pattern matching instead, a.k.a. "bytesigs").  The inverse is usually much easier.
 
 The third cause is that a game update broke bytesigs.
 
@@ -75,3 +77,5 @@ You've installed my build of TF2Attributes, but you neglected to update the game
 > None of the plugins are loading because the required extension(s) isn't/aren't running.
 
 Make sure you've download the releases, not the sources.  Also make sure that you are downloading the extension packages specific to your server platform.  I usually package Windows releases in `.zip` archives, whereas Linux are packaged in `.tar.gz` or a similar tarballed archive.
+
+Plugin releases are generally only `.zip`, since it's supported well-enough on both platforms.  [Don't @me to ask why I don't package everything in `.zip`.](https://en.wiktionary.org/wiki/bikeshedding)

@@ -504,6 +504,24 @@ Here are a list of weapon attributes in this pack.
 - Requested by Crafting.
 - Applicable to the Demoman's grenade launchers.  
 
+### `shake on step`
+- Every time the player takes a step, a visual shaking effect is applied to themselves and all nearby players.  This is a passive attribute.
+- Provided by `shake_on_step.smx`
+- Attribute value is a varstring with the following options:
+  - `amplitude` and `frequency` are shake parameters.
+  - `range` determines the maximum range of the shaking.  The amplitude of the shake applied to a player decreases linearly with range.
+- Requested by Karma Charger and used in his [Joke Class: Tank][] video.
+- Applicable to any weapon, or can be applied to the player.
+
+### `shake on hit`
+- Every time the player hits anything (the ground, another player, etc.), a visual shaking effect is applied to themselves.  If they hit a player, they also get a shaking effect.
+- Provided by `shake_on_hit.smx`
+- Attribute value is a varstring with the following options:
+  - `amplitude` and `frequency` are shake parameters.
+  - `duration` determines the duration of the shaking effect.
+- Requested by Karma Charger and used in his [Joke Class: Tank][] video.
+- Applicable to melee weapons only.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -535,3 +553,4 @@ Here are a list of weapon attributes in this pack.
 [Nailgun]: https://youtu.be/G3dS04o3qNU
 [County Killer]: https://youtu.be/X6h1lnoUaS4
 [Supply Chain]: https://youtu.be/jx27FOdvR9E
+[Joke Class: Tank]: https://youtu.be/I7Czig2lagY

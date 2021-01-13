@@ -522,6 +522,16 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [Joke Class: Tank][] video.
 - Applicable to melee weapons only.
 
+### `reload full clip at once`
+- Weapon replenishes the entire clip on reload, instead of just one shot.  Avoids broken animations normally caused by toggling off the `m_bReloadsSingly` property on weapons.
+- Provided by `reload_full_clip_at_once.smx`
+- Attribute value is a non-zero value, specifically being one of the following:
+    - If set to 1, the amount deducted from reserve ammo is equal to the amount added to clip.
+    - ... 2, the amount deducted is the maximum size of the clip (any ammo in the weapon before reloading is effectively discarded).
+    - ... 3, the amount deducted is always 1 (the ammo count effectively being the number of times the weapon can be reloaded).
+- Requested by Karma Charger and used in his [M1 Garand][] video.
+- Can be applied to any non-energy-based weapon.  Also known to work correctly with Pistols and SMGs (for discarding existing clips).  Known issue with deducting twice on Rocket Launchers.
+
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks
 [Plastic Pisstol]: https://youtu.be/rxdH2UV_sSc
@@ -554,3 +564,4 @@ Here are a list of weapon attributes in this pack.
 [County Killer]: https://youtu.be/X6h1lnoUaS4
 [Supply Chain]: https://youtu.be/jx27FOdvR9E
 [Joke Class: Tank]: https://youtu.be/I7Czig2lagY
+[M1 Garand]: https://youtu.be/Fvoqd9p353E

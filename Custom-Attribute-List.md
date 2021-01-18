@@ -530,7 +530,7 @@ Here are a list of weapon attributes in this pack.
     - ... 2, the amount deducted is the maximum size of the clip (any ammo in the weapon before reloading is effectively discarded), similar to the behavior of the Force-a-Nature.
     - ... 3, the amount deducted is always 1 (the ammo count effectively being the number of times the weapon can be reloaded).
 - Requested by Karma Charger and used in his [M1 Garand][] video.
-- Can be applied to any non-energy-based weapon.  Also known to work correctly with Pistols and SMGs (for discarding existing clips).  Known issue with deducting twice on Rocket Launchers.
+- Can be applied to any non-energy-based weapon.  Also known to work correctly with Pistols / SMGs / Revolvers (for discarding existing clips).  Known issue with deducting twice on Rocket Launchers.
 
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks

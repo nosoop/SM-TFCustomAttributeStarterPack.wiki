@@ -401,6 +401,7 @@ Here are a list of weapon attributes in this pack.
 - Provided by `attr_buff_override.smx`
 - Attribute value is a multiplier on the buff effect's radius.
 - Applicable to the Soldier's banner items.
+- **Note:** The native attribute class `mod_soldier_buff_range` is supported for built-in and custom buff effects.  As it's not present in the schema, you would need to use a schema injecting mechanism such as [Hidden Dev Attributes][] for the game to recognize the attribute.
 
 ### `sniper weapon rate mod on hit`
 - Clicking on an enemy while zoomed in and fully charged with a Sniper Rifle applies a firing and reload rate modifier to the selected player (if they take damage).  `sniper weapon rate mod on hit ally` is also available to apply the same modifiers to teammates.
@@ -531,6 +532,8 @@ Here are a list of weapon attributes in this pack.
     - ... 3, the amount deducted is always 1 (the ammo count effectively being the number of times the weapon can be reloaded).
 - Requested by Karma Charger and used in his [M1 Garand][] video.
 - Can be applied to any non-energy-based weapon.  Also known to work correctly with Pistols / SMGs / Revolvers (for discarding existing clips).  Known issue with deducting twice on Rocket Launchers.
+
+[Hidden Dev Attributes]: https://forums.alliedmods.net/showthread.php?t=326853
 
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks

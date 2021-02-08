@@ -533,6 +533,16 @@ Here are a list of weapon attributes in this pack.
 - Requested by Karma Charger and used in his [M1 Garand][] video.
 - Can be applied to any non-energy-based weapon.  Also known to work correctly with Pistols / SMGs / Revolvers (for discarding existing clips).  Known issue with deducting twice on Rocket Launchers.
 
+### `exploding shield bash`
+- Player emits an explosion after charging with the shield.  (The attribute name is currently a bit of a misnomer; it was originally written with the assumption that only impacts against another player / world geometry would trigger it.)
+- Provided by `explosive_shield_bash.smx`
+- Attribute value is a varstring with the following options:
+  - `particle` is the particle used on explosion.
+  - `sound` is a game sound entry used for the explosion.
+  - `damage` and `radius` are hopefully self-explanatory at this point.
+- Requested by Karma Charger and used in his [Chargin C4][] video.
+- Can be applied to shields.
+
 [Hidden Dev Attributes]: https://forums.alliedmods.net/showthread.php?t=326853
 
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
@@ -568,3 +578,4 @@ Here are a list of weapon attributes in this pack.
 [Supply Chain]: https://youtu.be/jx27FOdvR9E
 [Joke Class: Tank]: https://youtu.be/I7Czig2lagY
 [M1 Garand]: https://youtu.be/Fvoqd9p353E
+[Chargin C4]: https://youtu.be/a_auPZ4HIGY

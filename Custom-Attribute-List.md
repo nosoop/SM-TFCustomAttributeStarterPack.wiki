@@ -221,7 +221,7 @@ Here are a list of weapon attributes in this pack.
 - Works on flamethrowers (including the Dragon's Fury).  Works well with the `airblast_destroy_projectile` attribute.
 
 ### `generate rage over time`
-- The player's rage meter automatically fills over time.
+- The player's rage meter automatically fills over time.  Note that this affects the rage meter specifically; other item charge meters don't necessarily use the same property.
 - Provided by `generate_rage_over_time.smx`
 - Attribute value is the amount of time in seconds before the rage meter is filled.
 - Requested by Karma Charger and used in his [Talos][] video.

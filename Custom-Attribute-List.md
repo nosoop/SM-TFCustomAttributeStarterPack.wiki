@@ -474,7 +474,7 @@ Here are a list of weapon attributes in this pack.
   - `overheat_spread_scale` is the multiplier applied to bullet spread based on current overheat (1.0 is unchanged, default)
 - An additional attribute `weapon overheat sound` controls the sound played when max overheat is reached.  This should be a relative path to a sound file without the `sound/` prefix.
 - A ConVar `cattr_overheat_meter_mode` is available to globally configure the overheat HUD display.
-- Requested by The Great Weegee; alt-fire work requested by [name withheld until I get clearance to include their name here].
+- Requested by The Great Weegee; alt-fire work requested by kingofings.
 - Applicable to all weapons.
 
 ### `spontaneous explode at aim`

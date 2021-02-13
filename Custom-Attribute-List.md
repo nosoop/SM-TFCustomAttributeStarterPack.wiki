@@ -465,6 +465,8 @@ Here are a list of weapon attributes in this pack.
 - Provided by `weapon_overheat.smx`
 - Attribute value is a varstring with the following options: 
   - `heat_rate` is the percentage amount of overheat applied per instance of weapon fire (for flamethrowers it's per game tick) &mdash; 1.0 is 100%
+  - `heat_rate_alt` is the percentage amount of overheat applied per instance of weapon alt-fire, or for miniguns, the amount gained per second while it is spun up and ready to fire.  Same values as above.
+    - Confirmed tested on the Minigun, Short Circuit (where it only applies overheat on successful use), and Flamethrower
   - `cooldown` is the duration the weapon is disabled once max overheat is reached
   - `decay_time` is the duration before overheat begins decaying
   - `decay_rate` is the amount of overheat decayed per second (1.0 is 100%)
@@ -472,7 +474,7 @@ Here are a list of weapon attributes in this pack.
   - `overheat_spread_scale` is the multiplier applied to bullet spread based on current overheat (1.0 is unchanged, default)
 - An additional attribute `weapon overheat sound` controls the sound played when max overheat is reached.  This should be a relative path to a sound file without the `sound/` prefix.
 - A ConVar `cattr_overheat_meter_mode` is available to globally configure the overheat HUD display.
-- Requested by The Great Weegee.
+- Requested by The Great Weegee; alt-fire work requested by [name withheld until I get clearance to include their name here].
 - Applicable to all weapons.
 
 ### `spontaneous explode at aim`

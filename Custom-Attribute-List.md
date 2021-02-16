@@ -532,7 +532,7 @@ Here are a list of weapon attributes in this pack.
     - If set to 1, the amount deducted from reserve ammo is equal to the amount added to clip, similar to full-clip reloads performed by the Pistol and SMG.
     - ... 2, the amount deducted is the maximum size of the clip (any ammo in the weapon before reloading is effectively discarded), similar to the behavior of the Force-a-Nature.
     - ... 3, the amount deducted is always 1 (the ammo count effectively being the number of times the weapon can be reloaded).
-- Requested by Karma Charger and used in his [M1 Garand][] video.
+- Requested by Karma Charger and first used in his [M1 Garand][] video.
 - Can be applied to any non-energy-based weapon.  Also known to work correctly with Pistols / SMGs / Revolvers (for discarding existing clips).  Known issue with deducting twice on Rocket Launchers.
 
 ### `exploding shield bash`

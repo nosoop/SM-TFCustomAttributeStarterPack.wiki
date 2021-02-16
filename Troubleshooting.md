@@ -20,7 +20,7 @@ For the starter pack specifically, the builds may be outdated.  There aren't aut
 
 That generally indicates a failure to retrieve a signature.  The tl;dr of it is that supporting Windows is a hassle.
 
-One of the causes is that due to the byte-based signature lookup on Windows, multiple plugins cannot detour the same function.  Remove other plugins that hook the same function for now.  This shouldn't be happening any more within the starter pack itself, but it may happen again as new plugins are written and detouring functions that are already being detoured.  You may also run into this issue running attribute plugins from other sources, or if you've ended up installing multiple instances of the same plugin.
+One of the causes is that due to the byte-based signature lookup on Windows, multiple plugins cannot detour the same function.  Remove other plugins that hook the same function for now.  This shouldn't be happening any more within the starter pack itself, but it may happen again as new plugins are written and detouring functions that are already being detoured.  You may also run into this issue running plugins from other sources that also hook into those functions, or if you've ended up installing multiple instances of the same plugin.
 
 Another cause is that no signature is provided at all.
 

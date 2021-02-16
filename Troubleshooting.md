@@ -68,7 +68,7 @@ You've installed both Custom Weapons 2 and Custom Weapons 3.  Only one of them s
 
 > A message "[tf2attributes.smx] Could not initialize call to CEconItem::SetCustomName" shows up in console.
 
-You've installed an old build of FlaminSarge's TF2Attributes.  As the upstream plugin is a bit behind on prebuilt releases, [please download my personal build](https://github.com/nosoop/tf2attributes/releases/tag/1.3.3%2B1.6.0).
+You've installed an old build of FlaminSarge's TF2Attributes.  As the upstream plugin is a bit behind on prebuilt releases, [please download the most recent stable release of my personal build](https://github.com/nosoop/tf2attributes/releases).
 
 > A message "[SM] Exception reported: Could not initialize call to CTFPlayer::AddCustomAttribute" shows up in console.
 

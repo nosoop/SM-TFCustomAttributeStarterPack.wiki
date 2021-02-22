@@ -1,5 +1,7 @@
 Here are a list of weapon attributes in this pack.
 
+Newer attributes are listed at the bottom; this page was created some time after the Starter Pack came out so the first few aren't in chronological order.
+
 ### `alt fire throws cleaver`
 - Throws a Flying Guillotine on alt-fire, disabling the weapon for a period of time.
 - Provided by `alt_fire_throws_cleaver.smx`

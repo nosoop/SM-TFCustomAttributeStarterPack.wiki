@@ -547,6 +547,20 @@ Newer attributes are listed at the bottom; this page was created some time after
 - Requested by Karma Charger and used in his [Chargin C4][] video.
 - Can be applied to shields.
 
+### `mult self flare radius`
+- Scales the radius used when determining if the Pyro is affected by the blast of their flare projectile.  The game calculates this separately from the blast radius inflicted on enemies.
+- Provided by `flare_mods.smx`
+- Attribute value specifies the radius multiplier.
+- Requested by Karma Charger and used in his [Force-Ten-Scorch-Shot][] video.
+- Can be applied to flare guns.
+
+### `mult self flare damage`
+- Scales the damage received by a Pyro from their own flare.
+- Provided by `flare_mods.smx`
+- Attribute value specifies the damage multiplier.
+- Requested by Karma Charger and used in his [Force-Ten-Scorch-Shot][] video.
+- Can be applied to flare guns.
+
 [Hidden Dev Attributes]: https://forums.alliedmods.net/showthread.php?t=326853
 
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
@@ -583,3 +597,4 @@ Newer attributes are listed at the bottom; this page was created some time after
 [Joke Class: Tank]: https://youtu.be/I7Czig2lagY
 [M1 Garand]: https://youtu.be/Fvoqd9p353E
 [Chargin C4]: https://youtu.be/a_auPZ4HIGY
+[Force-Ten-Scorch-Shot]: https://youtu.be/w60ePhJuqqA

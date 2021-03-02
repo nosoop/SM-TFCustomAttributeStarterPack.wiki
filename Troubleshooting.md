@@ -12,7 +12,7 @@ You may also want to refer to the following other resources:
 
 > I can't find the compiled `.smx` files, only `.sp`.
 
-In most cases, I provide precompiled plugins [in the releases section](https://github.com/nosoop/SM-TFCustomAttributeStarterPack/releases).  For other repositories, the link to that section is right above the file listing on the main repository view.
+[Precompiled plugins for the Starter Pack are available in the releases section.](https://github.com/nosoop/SM-TFCustomAttributeStarterPack/releases)  For other repositories, there is a releases section on the main repository view; Github likes changing where it is every now and then so I can't be bothered to point to the exact location.
 
 For the starter pack specifically, the builds may be outdated.  There aren't automatically generated release artifacts (yet), so it's highly recommended to learn how to build from source.
 

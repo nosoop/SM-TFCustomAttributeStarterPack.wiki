@@ -16,6 +16,13 @@ In most cases, I provide precompiled plugins [in the releases section](https://g
 
 For the starter pack specifically, the builds may be outdated.  There aren't automatically generated release artifacts (yet), so it's highly recommended to learn how to build from source.
 
+> It isn't working :(
+
+You'll need more information than that:
+
+- Verify that you've installed the dependencies.  This includes Team Fortress 2, MetaMod:Source, and SourceMod.
+- Check the SourceMod error logs for load errors.  You can also type `sm plugins list` in the server console to see if the attribute plugin you're trying to use failed to load.
+
 > An error "Exception reported: Invalid Handle 0" is reported when trying to load a plugin on Windows.  Topmost entry in the stack trace is `DHookEnableDetour`.
 
 That generally indicates a failure to retrieve a signature.  The tl;dr of it is that supporting Windows is a hassle.

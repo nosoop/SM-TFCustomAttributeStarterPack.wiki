@@ -34,7 +34,7 @@ Another cause is that no signature is provided at all.
 
 I try to provide Windows signatures when I can, but some plugins are designed for Linux first, depending on the end-user that paid me to develop it, and porting over to Windows isn't always successful without completely redesigning the plugin.  This is primarily due to Windows builds not having named symbols for signatures (using byte pattern matching instead, a.k.a. "bytesigs").  The inverse is usually much easier.
 
-The third cause is that a game update broke bytesigs.  In that case, do file an issue if one doesn't already exist.
+The third cause is that a game update broke bytesigs.  In that case, do file an issue if one isn't already open.
 
 ## Starter Pack
 

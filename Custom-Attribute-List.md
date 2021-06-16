@@ -76,6 +76,7 @@ Newer attributes are listed at the bottom; this page was created some time after
   - `sap_time` is the grace period after a building is sapped before the Spy has ownership.  Defaults to 5 seconds.
   - `self_destruct_time` is the grace period before the building is destroyed.  Must be larger than 0.  Defaults to 15.0.  Should probably be moved into a separate attribute.
   - `can_autoremove` is a bitfield representing the types of reprogrammed buildings that can be force-destroyed when the owning Engineer changes classes or wrenches &mdash; `1` for Dispenser, `2` for Teleporter, `4` for Sentry Gun.  Add (bitwise-or) the values.  For example, to allow Dispensers and Teleporters to automatically detonate, use the value `3` (`1 + 2`).  Manual detonations through the Destroy PDA are always prevented.
+    - Other plugins that have to handle destroying buildings on loadout changes can detect this by checking if bit `(1 << 16)` is set on the `m_spawnflags` property on the building.
 - Requested by Karma Charger and used in his [Subjugated Saboteur][] video.  `can_autoremove` support requested by kingofings.
 - Only applicable to sappers.
 

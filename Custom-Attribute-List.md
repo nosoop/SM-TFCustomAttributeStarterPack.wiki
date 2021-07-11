@@ -133,11 +133,12 @@ Newer attributes are listed at the bottom; this page was created some time after
 - Applicable to any weapon with a clip.  Untested on weapons that use the ammo counter as their clip (such as flamethrowers and miniguns).
 
 ### `keep disguise on attack`
-- Prevents a Spy from losing their disguise when they attack.  Wrapper for an unusable official attribute.
-- Provided by `keep_disguise_on_attack.smx`
-- Attribute value is non-zero to enable.
-- Requested by Crafting.
-- Applicable to any weapon that can attack, though obviously only works if the player is disguised.
+- ❌ This attribute has been removed.  Please use the native implementation via [Hidden Dev Attributes][] instead.
+- ~~Prevents a Spy from losing their disguise when they attack.  Wrapper for an unusable official attribute.~~
+- ~~Provided by `keep_disguise_on_attack.smx`~~
+- ~~Attribute value is non-zero to enable.~~
+- ~~Requested by Crafting.~~
+- ~~Applicable to any weapon that can attack, though obviously only works if the player is disguised.~~
 
 ### `lunchbox override pickup type`
 - Directly patches the Heavy's lunch item throw behavior to allow specifying various pickups.  Models remain unchanged.
@@ -270,11 +271,12 @@ Newer attributes are listed at the bottom; this page was created some time after
 - Applied to the Scout's drink secondary items (Bonk!, Crit-a-Cola) and Heavy consumable secondary items (Sandvich, Dalokohs, etc.).
 
 ### `mult energy ring speed`
-- Scales the speed of `tf_projectile_energy_ring` entities.
-- Provided by `energy_ring_speed_mult.smx`
-- Attribute value is a float multiplier on the default speed (1200HU/s).  Note that the game seems to clamp velocity components past around 3600HU/s, so multipliers past 3.0 may go in unexpected directions.
-- Requested by Karma Charger and used in his [Wunderwaffe DG-2][] video.
-- Only applicable to the Righteous Bison or Pomson, unless another plugin spawns them.
+- ❌ This attribute has been removed.  Please use the native `mult_projectile_speed` attribute class with [TF2 Attribute Support Fixes][] instead.
+- ~~Scales the speed of `tf_projectile_energy_ring` entities.~~
+- ~~Provided by `energy_ring_speed_mult.smx`~~
+- ~~Attribute value is a float multiplier on the default speed (1200HU/s).  Note that the game seems to clamp velocity components past around 3600HU/s, so multipliers past 3.0 may go in unexpected directions.~~
+- ~~Requested by Karma Charger and used in his [Wunderwaffe DG-2][] video.~~
+- ~~Only applicable to the Righteous Bison or Pomson, unless another plugin spawns them.~~
 
 ### `energy ring impact effect on destroy`
 - Provides a screen shake and accompanying sound effect when a `tf_projectile_energy_ring` entity is destroyed.  The sound is hardcoded into the plugin.
@@ -564,6 +566,7 @@ Newer attributes are listed at the bottom; this page was created some time after
 - Can be applied to flare guns.
 
 [Hidden Dev Attributes]: https://forums.alliedmods.net/showthread.php?t=326853
+[TF2 Attribute Support Fixes]: https://github.com/nosoop/SM-TFAttributeSupport
 
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks

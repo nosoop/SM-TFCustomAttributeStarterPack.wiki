@@ -304,6 +304,7 @@ Newer attributes are listed at the bottom; this page was created some time after
 - Only applicable to Demoman secondary items (Shields, mainly).
 
 ### `mod crit type vs disguised players`
+- ❌ This attribute has been removed.  [`mod crit type on target condition`](#mod-crit-type-on-target-condition) serves the same purpose, but has greater flexibility in which conditions it can use.
 - Applies a crit modifier when hitting disguised players.
 - Provided by `mod_crit_type_vs_disguised_players.smx`
 - Attribute value can be set to 1 to apply mini-crits, or 2 for full crits.

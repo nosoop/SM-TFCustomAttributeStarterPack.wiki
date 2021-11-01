@@ -495,6 +495,7 @@ Newer attributes are listed at the bottom; this page was created some time after
 
 ### `sniper rifle zoomed reload`
 - Sniper rifles with this attribute set can be reloaded without unscoping, much like the effect while in the Hitman's Heatmaker's "Focus" mode.
+  - Do note that with client prediction in place, you will see part of the unzoom animation if running this on a dedicated server.
 - Provided by `disable_sniper_unzoom.smx`
 - Attribute value is a non-zero value to enable.
 - Requested by Karma Charger and used in his [County Killer][] video.

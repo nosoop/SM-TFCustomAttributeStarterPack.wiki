@@ -19,6 +19,7 @@ You may also want to refer to the following other resources:
 You'll need more information than that:
 
 - Verify that you've installed the dependencies.  This includes Team Fortress 2, MetaMod:Source, and SourceMod.
+  - If you're not familiar with this, I've written up [a guide that can walk you through installing the dedicated software components](https://wiki.alliedmods.net/User:Nosoop/Guide/Setup#Installing_the_Server).
 - Check the SourceMod error logs for load errors.  You can also type `sm plugins list` in the server console to see if the attribute plugin you're trying to use failed to load.
 - If the plugin is indeed loaded, read up on [Applying Custom Attributes][].
 
@@ -28,11 +29,11 @@ You'll need more information than that:
 
 That generally indicates a failure to retrieve a signature.  The tl;dr of it is that supporting Windows is a hassle.
 
-One of the causes is that due to the byte-based signature lookup on Windows, multiple plugins cannot detour the same function.  Remove other plugins that hook the same function for now.  This shouldn't be happening any more within the starter pack itself, but it may happen again as new plugins are written and detouring functions that are already being detoured.  You may also run into this issue running plugins from other sources that also hook into those functions, or if you've ended up installing multiple instances of the same plugin.
+One of the causes is that due to the byte-based signature lookup on Windows, multiple plugins cannot detour the same function (**update:** this should be resolved in SourceMod 1.11).  Remove other plugins that hook the same function for now.  This shouldn't be happening any more within the starter pack itself, but it may happen again as new plugins are written and detouring functions that are already being detoured.  You may also run into this issue running plugins from other sources that also hook into those functions, or if you've ended up installing multiple instances of the same plugin.
 
 Another cause is that no signature is provided at all.
 
-I try to provide Windows signatures when I can, but some plugins are designed for Linux first, depending on the end-user that paid me to develop it, and porting over to Windows isn't always successful without completely redesigning the plugin.  This is primarily due to Windows builds not having named symbols for signatures (using byte pattern matching instead, a.k.a. "bytesigs").  The inverse is usually much easier.
+I try to provide Windows signatures when I can, but some plugins are designed for Linux first, depending on the end-user that paid me to develop it, and porting over to Windows isn't always successful without completely redesigning the plugin.  This is primarily due to Windows builds not having named symbols for signatures (using byte pattern matching instead, a.k.a. "bytesigs").  The inverse is usually much easier.  Windows builds also occasionally inline functions, meaning that a function call is replaced with the contents of a function; this means that hooking each instance becomes much more complicated.
 
 The third cause is that a game update broke bytesigs.  In that case, do file an issue if one isn't already open.
 

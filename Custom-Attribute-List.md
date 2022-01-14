@@ -567,8 +567,25 @@ Newer attributes are listed at the bottom; this page was created some time after
 - Requested by Karma Charger and used in his [Force-Ten-Scorch-Shot][] video.
 - Can be applied to flare guns.
 
+### `addcond while active`
+- Applies a condition to a player when a certain weapon is active, then removes it when the weapon is no longer active.
+- Provided by `addcond_while_active.smx`
+- Attribute value is a single name from the "Internal Name" column of [this condition list][addcond].
+- Requested by JohnnyAlexander.
+- Can be applied to any non-wearable weapon (i.e., you must be able to switch to and holster it).
+
+### `mvm attributes`
+- Provides a subset of named MvM bot populator attributes.
+- Provided by `mvm_attributes.smx`
+- Attribute value is a space-delimited subset of the following strings: `SpawnWithFullCharge`, `AlwaysCrit`, `VaccinatorBullets`, `VaccinatorBlast`, `VaccinatorFire`, `ImmuneBullet`, `ImmuneBlast`, `ImmuneFire`, `MeleeOnly`, `PrimaryOnly`, `SecondaryOnly`.
+  - An example of a valid value is the string "AlwaysCrit ImmuneBlast".
+- Requested by JohnnyAlexander.
+- Can be applied to any item.
+
+
 [Hidden Dev Attributes]: https://forums.alliedmods.net/showthread.php?t=326853
 [TF2 Attribute Support Fixes]: https://github.com/nosoop/SM-TFAttributeSupport
+[addcond]: https://wiki.teamfortress.com/wiki/Cheats#addcond
 
 [Magnum Opus]: https://youtu.be/Qrl9JsKlWYQ
 [Der Schmerzschild]: https://youtu.be/TwzrPWpvBks

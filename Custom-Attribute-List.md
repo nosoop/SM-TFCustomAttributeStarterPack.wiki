@@ -98,7 +98,7 @@ Newer attributes are listed at the bottom; this page was created some time after
 - Applies an arbitrary condition for a stackable duration whenever a player is hurt with this weapon.
 - Provided by `condition_stack_on_hit.smx`
 - Attribute value is a varstring with the following options:
-  - `condition` is the condition's integer value to be applied.  Not all conditions are guaranteed to work.
+  - `condition` is the condition's integer value or [internal name][addcond] to be applied.  Not all conditions are guaranteed to work.
   - `falloff_range_min` / `falloff_range_max` is the range at which the condition duration drops off.  Minimum range is 32.0 (which is about as close as another player can be).
   - `duration_at_min` / `duration_at_max` is the range of durations that can be set with the condition.
   - `max_duration` is the maximum duration that can be applied.
@@ -220,7 +220,7 @@ Newer attributes are listed at the bottom; this page was created some time after
 - Airblasting projectiles adds a specified condition to the airblasting player for a specified duration.
 - Provided by `airblast_projectiles_adds_self_condition.smx`
 - Attribute value is a varstring with the following options:
-  - `condition` is the condition's integer value to be applied.  Not all conditions are guaranteed to work.
+  - `condition` is the condition's integer value or [internal name][addcond] to be applied.  Not all conditions are guaranteed to work.
   - `duration` is the duration the condition is applied for.
 - Requested by Karma Charger and used in his [Magic Wand][] video.
 - Works on flamethrowers (including the Dragon's Fury).  Works well with the `airblast_destroy_projectile` attribute.
@@ -258,7 +258,7 @@ Newer attributes are listed at the bottom; this page was created some time after
 - Crusader's Crossbow effect that applies a condition to teammates hit with the healing bolt.  May require a certain amount of ubercharge to be deducted.
 - Provided by `crossbow_addcond_on_teammate_hit`.
 - Attribute value is a varstring with the following options:
-  - `condition` is a condition index to be applied.
+  - `condition` is a condition index or [internal name][addcond] to be applied.
   - `duration` is an amount of time for the applied condition.
   - `charge_required` is the amount of charge required and deducted to trigger the condition effect.  Must be a number between [0, 1].
 - Requested by Karma Charger and used in his [Brainteaser][] video.
@@ -424,7 +424,7 @@ Newer attributes are listed at the bottom; this page was created some time after
 - Provided by `minigun_radial_buff.smx`
 - Attribute value is a varstring with the following options:
   - `radius` is the maximum distance a teammate can be to receive the buff.
-  - `condition` is a condition index to be applied.
+  - `condition` is a condition index or [internal name][addcond] to be applied.
   - `duration` is the effect duration.
 - Requested by Karma Charger and used in his [Drive By][] video.
 - Applicable to miniguns.
@@ -442,7 +442,7 @@ Newer attributes are listed at the bottom; this page was created some time after
 - Applies a crit modifier if the target player is under a specific condition.  The weapon must be active.
 - Provided by `mod_crit_type_vs_condition.smx`
 - Attribute value is a varstring with the following options:
-  - `condition` that the target must be in, as an integer value.
+  - `condition` that the target must be in, as an integer value or [internal name][addcond].
   - `crit_type` is the critical hit type to set.  `1` for mini-crits, `2` for full crits.
 - Applicable to damage-dealing weapons.
 
@@ -450,7 +450,7 @@ Newer attributes are listed at the bottom; this page was created some time after
 - Applies a crit modifier if the attacker / weapon owner is under a specific condition.  The weapon must be active.
 - Provided by `mod_crit_type_vs_condition.smx`
 - Attribute value is a varstring with the following options:
-  - `condition` that the attacker must be in, as an integer value.
+  - `condition` that the attacker must be in, as an integer value or [internal name][addcond].
   - `crit_type` is the critical hit type to set.  `1` for mini-crits, `2` for full crits.
 - Applicable to damage-dealing weapons.
 

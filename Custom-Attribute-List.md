@@ -579,6 +579,7 @@ Newer attributes are listed at the bottom; this page was created some time after
 - Provided by `mvm_attributes.smx`
 - Attribute value is a space-delimited subset of the following strings: `SpawnWithFullCharge`, `AlwaysCrit`, `VaccinatorBullets`, `VaccinatorBlast`, `VaccinatorFire`, `ImmuneBullet`, `ImmuneBlast`, `ImmuneFire`, `MeleeOnly`, `PrimaryOnly`, `SecondaryOnly`.
   - An example of a valid value is the string "AlwaysCrit ImmuneBlast".
+  - Holstered items' attribute values are also included in this calculation.
 - Requested by JohnnyAlexander.
 - Can be applied to any item.
 

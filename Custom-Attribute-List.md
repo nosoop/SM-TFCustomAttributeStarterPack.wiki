@@ -585,6 +585,13 @@ Newer attributes are listed at the bottom; this page was created some time after
 - Requested by JohnnyAlexander.
 - Can be applied to any item.
 
+### `ubercharge drain rate per extra player`
+- Allows for modifying the rate of the additional Medigun active charge drain incurred when juggling heal targets.
+- Provided by `uber_drain_rate_per_extra_player.smx`
+- Attribute value is a multiplier on the charge drain &mdash; `m * 1/8` charge drained per second, assuming normal ubercharge duration of 8 seconds.  By default, this is the game's default rate of 0.5, meaning that each additional player being healed during the charge will cause an additional drain of `0.5 * 1/8 = 1/16 = 6.25%` per second.
+- I felt like doing this.  Needed an example of Source Scramble's `GetAddressOfCell` functionality.
+- Applicable to Mediguns.
+
 
 [Hidden Dev Attributes]: https://forums.alliedmods.net/showthread.php?t=326853
 [TF2 Attribute Support Fixes]: https://github.com/nosoop/SM-TFAttributeSupport

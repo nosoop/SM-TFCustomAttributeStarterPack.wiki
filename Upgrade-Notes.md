@@ -15,7 +15,10 @@ Changes in older versions that have been formatted with a ~~strikethrough~~ have
 - Removed the following attributes: `keep disguise on attack`, `mult energy ring speed`, `mod crit type disguised players`
 
 ### r183, 2020-11-23
-- ~~Added [TF2 Utils][] dependency: 0.7.0~~
+- ~~Upgraded [TF2 Utils][] dependency: 0.7.0~~
 
 ### r183, 2022-11-23
 - ~~Added [TF2 Utils][] dependency: 0.7.0~~
+
+[TF2 Utils]: https://github.com/nosoop/SM-TFUtils
+[Source Scramble]: https://github.com/nosoop/SMExt-SourceScramble

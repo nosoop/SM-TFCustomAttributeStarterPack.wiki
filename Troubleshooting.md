@@ -4,7 +4,7 @@ Here's a list of questions I've received, to hopefully ensure that I don't have 
 
 You may also want to refer to the following other resources:
 - the troubleshooting subsection on [Applying Custom Attributes][apply] for the core system (some may be duplicated here)
-- the [issue tracker](https://github.com/nosoop/SM-TFCustomAttributeStarterPack/issues) to ensure it's not a known problem
+- the [issue tracker](https://github.com/nosoop/SM-TFCustomAttributeStarterPack/issues) to ensure it's not a known problem; also [check issues filed under the "install help" label](https://github.com/nosoop/SM-TFCustomAttributeStarterPack/issues?q=label%3A%22install+help%22) as other end-users may have run into the same issue.
 
 [apply]: https://github.com/nosoop/SM-TFCustAttr/wiki/Applying-Custom-Attributes#troubleshooting
 

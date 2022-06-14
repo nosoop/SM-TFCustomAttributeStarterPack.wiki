@@ -20,6 +20,7 @@ You'll need more information than that:
 
 - Verify that you've installed the dependencies.  This includes Team Fortress 2, MetaMod:Source, and SourceMod.
   - If you're not familiar with this, I've written up [a guide that can walk you through installing the dedicated software components](https://wiki.alliedmods.net/User:Nosoop/Guide/Setup#Installing_the_Server).
+  - This project only tracks / supports the current official version of Team Fortress 2.  Third-party SDK mods are not supported.  Older versions of Team Fortress 2 are not supported.
 - Check the SourceMod error logs for load errors.  You can also type `sm plugins list` in the server console to see if the attribute plugin you're trying to use failed to load.
 - If the plugin is indeed loaded, read up on [Applying Custom Attributes][].
 

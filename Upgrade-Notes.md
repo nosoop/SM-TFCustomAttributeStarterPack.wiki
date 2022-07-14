@@ -4,6 +4,9 @@ You'll want to skim the changes in case you need to do any additional things bes
 
 Changes in older versions that have been formatted with a ~~strikethrough~~ have newer overriding changes, so the happy path of updating from your current to the latest version should be to read over the line items that weren't stricken out.
 
+### workflow-build40, 2022-07-14
+- Upgraded [TF2 Utils][] dependency: 0.14.0 &rarr; 0.16.0
+
 ### workflow-build33, 2022-04-09
 - Upgraded [Source Scramble][] dependency: 0.3.3 &rarr; 0.6.0
 

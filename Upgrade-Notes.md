@@ -11,7 +11,7 @@ Changes in older versions that have been formatted with a ~~strikethrough~~ have
 - Upgraded [Source Scramble][] dependency: 0.3.3 &rarr; 0.6.0
 
 ### workflow-build28, 2022-01-14
-- Upgraded [TF2 Utils][] dependency: 0.12.0 &rarr; 0.14.0
+- ~~Upgraded [TF2 Utils][] dependency: 0.12.0 &rarr; 0.14.0~~
 
 ### workflow-build15, 2021-07-11
 - ~~Upgraded [TF2 Utils][] dependency: 0.7.0 &rarr; 0.12.0~~

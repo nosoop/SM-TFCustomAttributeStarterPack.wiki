@@ -594,6 +594,13 @@ Newer attributes are listed at the bottom; this page was created some time after
 - I felt like doing this.  Needed an example of Source Scramble's `GetAddressOfCell` functionality.
 - Applicable to Mediguns.
 
+### `owned building phasing`
+- Allows the Engineer to pass through their Sentry Gun, Dispenser, or both.
+- Provided by `owned_building_phasing.smx`
+- Attribute value is a varstring with the following options:
+  - `sentry` and `dispenser`, when set to 1, will allow the Engineer that owns the building to freely walk through it.
+- Requested by higps.
+- Applicable to melee weapons only.
 
 [Hidden Dev Attributes]: https://forums.alliedmods.net/showthread.php?t=326853
 [TF2 Attribute Support Fixes]: https://github.com/nosoop/SM-TFAttributeSupport

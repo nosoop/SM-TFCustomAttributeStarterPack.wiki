@@ -117,8 +117,10 @@ Newer attributes are listed at the bottom; this page was created some time after
   - `decay_start` determines when the multiplier begins to decay after no hits.
   - `decay_per_second` is the rate that the multiplier decreases.
   - `reset_on_kill` determines if kills reset the additive multiplier to 0.
-  - `show_on_hud` determines if the relative bonus damage is displayed on the HUD.  (Requires Custom Status HUD.)
+  - `show_on_hud` determines if the relative bonus damage is displayed on the HUD.  (Requires Custom Status HUD.)  Defaults to true; explicitly set to 0 to hide.
   - `ignore_self_dmg` prevents bonus damage being modified on self-inflicted damage.
+  - `window_max` clamps the amount added to the damage multiplier in a time window.  This is intended to limit the amount gained when damaging multiple players.
+  - `window_duration` is the time window.
 - Requested by Crafting.
 - Applicable to any damage-dealing weapon.
 

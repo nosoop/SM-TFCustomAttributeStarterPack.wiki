@@ -604,6 +604,11 @@ Newer attributes are listed at the bottom; this page was created some time after
 - Requested by higps.
 - Applicable to melee weapons only.
 
+### `custom ball impact effect`
+- Shared plugin that allows other plugins to replace the effect that occurs when Sandman / Wrap Assassin balls hit an entity.
+- Provided by `custom_ball_impact_effect.smx`
+- Attribute value is a string specifying the name of an impact effect registered by another plugin.
+
 [Hidden Dev Attributes]: https://forums.alliedmods.net/showthread.php?t=326853
 [TF2 Attribute Support Fixes]: https://github.com/nosoop/SM-TFAttributeSupport
 [addcond]: https://wiki.teamfortress.com/wiki/Cheats#addcond

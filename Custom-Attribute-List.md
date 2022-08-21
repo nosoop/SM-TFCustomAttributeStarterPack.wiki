@@ -119,10 +119,10 @@ Newer attributes are listed at the bottom; this page was created some time after
   - `reset_on_kill` determines if kills reset the additive multiplier to 0.
   - `show_on_hud` determines if the relative bonus damage is displayed on the HUD.  (Requires Custom Status HUD.)  Defaults to true; explicitly set to 0 to hide.
   - `ignore_self_dmg` prevents bonus damage being modified on self-inflicted damage.
-  - `window_max` clamps the amount added to the damage multiplier in a time window.  This is intended to limit the amount gained when damaging multiple players.
+  - `window_max` clamps the amount added to the damage multiplier in a time window.
   - `window_duration` is the time window.
 - Requested by Crafting.
-- Applicable to any damage-dealing weapon.
+- Applicable to any damage-dealing weapon.  However, due to how it's implemented, this attribute does not work predictably when hitting multiple targets at the same time.
 
 ### `oil replaces airblast`
 - Flamethrower alt-fire creates an "oil" projectile that can be ignited by fire damage-dealing weapons or burning players.  A reimplementation of the Firkin' Flamer from AW2 with a much more efficient oil system.

@@ -609,6 +609,13 @@ Newer attributes are listed at the bottom; this page was created some time after
 - Provided by `custom_ball_impact_effect.smx`
 - Attribute value is a string specifying the name of an impact effect registered by another plugin.
 
+### `mult damage vs targetcond`
+- Modifies the damage applied to a player based on if they are under a given condition.  Ignores DOT effects.
+- Provided by `mult_damage_vs_targetcond.smx`
+- Attribute value is a varstring with the following options:
+  - `condition` is a condition index or [internal name][addcond] to check for.
+  - `scale` is the factor that damage is modified by.
+
 [Hidden Dev Attributes]: https://forums.alliedmods.net/showthread.php?t=326853
 [TF2 Attribute Support Fixes]: https://github.com/nosoop/SM-TFAttributeSupport
 [addcond]: https://wiki.teamfortress.com/wiki/Cheats#addcond

@@ -2,6 +2,15 @@ These are the custom buff types available in this pack.
 
 The names are used as the values for the `custom buff type` attribute specified in the [Custom Attribute List](Custom-Attribute-List).
 
+Example(s):
+
+- To use `crit-banner`, you must set:
+  - `custom buff type` to `crit-banner`
+  - There are no additional attributes providing options, so that is the only attribute you need to apply.
+- To use `rocket-aiming-control`, you must set:
+  - `custom buff type` to `rocket-aiming-control`
+  - `rocket control buff turn rate` to a numerical value e.g. `0.05`
+
 `attr_buff_override.smx` must be running in addition to the providing plugins below.
 
 ### `crit-banner`

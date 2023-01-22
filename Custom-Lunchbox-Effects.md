@@ -2,10 +2,11 @@ These are the custom lunchbox effects available in this pack.
 
 The names are used as the values for the `custom lunchbox effect` attribute specified in the [Custom Attribute List](Custom-Attribute-List), and they may optionally have another attribute to control its properties.
 
-For example, to use `sugar frenzy`, you must set the attributes as follows:
+Example(s):
 
-- `custom lunchbox effect` must be set to `sugar frenzy`
-- `sugar frenzy drink properties` must be set to a string matching the form `duration=10 mult_postfiredelay=0.75`.
+- To use `sugar frenzy`, you must set the attributes as follows:
+  - `custom lunchbox effect` must be set to `sugar frenzy`
+  - `sugar frenzy drink properties` must be set to a string matching the form `duration=10 mult_postfiredelay=0.75`.
 
 `custom_lunchbox_effect.smx` must be running in addition to the providing plugins below.
 
